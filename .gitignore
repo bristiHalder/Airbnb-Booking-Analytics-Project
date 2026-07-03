@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Power BI
+*.pbix.tmp
+*.pbit
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Excluded per user request
+Airbnb_Executive_Dashboard.xlsx
+generate_excel_dashboard.py
+debug.html
