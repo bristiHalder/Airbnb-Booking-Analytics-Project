@@ -1,0 +1,76 @@
+LocationKey,City,Country,CountryCode,Region,Neighborhood,Latitude,Longitude,MarketTier,CityPopulationTier,Hemisphere
+1,New York,United States,US,North America,All,40.7128,-74.006,Tier 1,1,N
+2,New York,United States,US,North America,Manhattan,40.7053,-73.979,Tier 1,1,N
+3,New York,United States,US,North America,Brooklyn,40.7267,-74.0001,Tier 1,1,N
+4,New York,United States,US,North America,Queens,40.6922,-74.0266,Tier 1,1,N
+5,New York,United States,US,North America,Williamsburg,40.6863,-73.984,Tier 1,1,N
+6,Los Angeles,United States,US,North America,All,34.0522,-118.2437,Tier 1,1,N
+7,Los Angeles,United States,US,North America,Hollywood,34.0583,-118.2312,Tier 1,1,N
+8,Los Angeles,United States,US,North America,Venice Beach,34.0234,-118.2155,Tier 1,1,N
+9,Los Angeles,United States,US,North America,Santa Monica,34.0721,-118.261,Tier 1,1,N
+10,Los Angeles,United States,US,North America,Downtown,34.0331,-118.2627,Tier 1,1,N
+11,Miami,United States,US,North America,All,25.7617,-80.1918,Tier 1,1,N
+12,Miami,United States,US,North America,South Beach,25.75,-80.1903,Tier 1,1,N
+13,Miami,United States,US,North America,Brickell,25.7576,-80.2043,Tier 1,1,N
+14,Miami,United States,US,North America,Wynwood,25.7684,-80.2134,Tier 1,1,N
+15,Miami,United States,US,North America,Coral Gables,25.7492,-80.1998,Tier 1,1,N
+16,London,United Kingdom,GB,Europe,All,51.5074,-0.1278,Tier 1,1,N
+17,London,United Kingdom,GB,Europe,Westminster,51.5048,-0.1107,Tier 1,1,N
+18,London,United Kingdom,GB,Europe,Shoreditch,51.4894,-0.1269,Tier 1,1,N
+19,London,United Kingdom,GB,Europe,Camden,51.5129,-0.155,Tier 1,1,N
+20,London,United Kingdom,GB,Europe,Kensington,51.5139,-0.1476,Tier 1,1,N
+21,Paris,France,FR,Europe,All,48.8566,2.3522,Tier 1,1,N
+22,Paris,France,FR,Europe,Le Marais,48.8305,2.3791,Tier 1,1,N
+23,Paris,France,FR,Europe,Montmartre,48.8845,2.3707,Tier 1,1,N
+24,Paris,France,FR,Europe,Saint-Germain,48.8449,2.3281,Tier 1,1,N
+25,Paris,France,FR,Europe,Bastille,48.8677,2.3486,Tier 1,1,N
+26,Barcelona,Spain,ES,Europe,All,41.3851,2.1734,Tier 1,1,N
+27,Barcelona,Spain,ES,Europe,Gothic Quarter,41.3624,2.1731,Tier 1,1,N
+28,Barcelona,Spain,ES,Europe,Eixample,41.3572,2.198,Tier 1,1,N
+29,Barcelona,Spain,ES,Europe,Barceloneta,41.3706,2.1832,Tier 1,1,N
+30,Barcelona,Spain,ES,Europe,Gracia,41.3738,2.1746,Tier 1,1,N
+31,Tokyo,Japan,JP,Asia Pacific,All,35.6762,139.6503,Tier 1,1,N
+32,Tokyo,Japan,JP,Asia Pacific,Shinjuku,35.679,139.6314,Tier 1,1,N
+33,Tokyo,Japan,JP,Asia Pacific,Shibuya,35.7044,139.6668,Tier 1,1,N
+34,Tokyo,Japan,JP,Asia Pacific,Asakusa,35.7026,139.674,Tier 1,1,N
+35,Tokyo,Japan,JP,Asia Pacific,Roppongi,35.6821,139.6756,Tier 1,1,N
+36,Sydney,Australia,AU,Asia Pacific,All,-33.8688,151.2093,Tier 1,1,S
+37,Sydney,Australia,AU,Asia Pacific,Bondi,-33.8935,151.1911,Tier 1,1,S
+38,Sydney,Australia,AU,Asia Pacific,Surry Hills,-33.8961,151.1988,Tier 1,1,S
+39,Sydney,Australia,AU,Asia Pacific,Darlinghurst,-33.8755,151.1956,Tier 1,1,S
+40,Sydney,Australia,AU,Asia Pacific,Manly,-33.8491,151.2007,Tier 1,1,S
+41,Dubai,UAE,AE,Middle East,All,25.2048,55.2708,Tier 2,2,N
+42,Dubai,UAE,AE,Middle East,Marina,25.1917,55.2734,Tier 2,2,N
+43,Dubai,UAE,AE,Middle East,Downtown,25.1833,55.2889,Tier 2,2,N
+44,Dubai,UAE,AE,Middle East,JBR,25.1793,55.3,Tier 2,2,N
+45,Dubai,UAE,AE,Middle East,Palm Jumeirah,25.2211,55.2527,Tier 2,2,N
+46,Lisbon,Portugal,PT,Europe,All,38.7223,-9.1393,Tier 2,2,N
+47,Lisbon,Portugal,PT,Europe,Alfama,38.6926,-9.1204,Tier 2,2,N
+48,Lisbon,Portugal,PT,Europe,Bairro Alto,38.7347,-9.1256,Tier 2,2,N
+49,Lisbon,Portugal,PT,Europe,Chiado,38.7386,-9.1649,Tier 2,2,N
+50,Lisbon,Portugal,PT,Europe,Belem,38.7138,-9.1623,Tier 2,2,N
+51,Bangkok,Thailand,TH,Asia Pacific,All,13.7563,100.5018,Tier 2,2,N
+52,Bangkok,Thailand,TH,Asia Pacific,Sukhumvit,13.7781,100.5092,Tier 2,2,N
+53,Bangkok,Thailand,TH,Asia Pacific,Silom,13.7462,100.4756,Tier 2,2,N
+54,Bangkok,Thailand,TH,Asia Pacific,Old City,13.745,100.4913,Tier 2,2,N
+55,Bangkok,Thailand,TH,Asia Pacific,Riverside,13.7701,100.5101,Tier 2,2,N
+56,Cape Town,South Africa,ZA,Africa,All,-33.9249,18.4241,Tier 2,2,S
+57,Cape Town,South Africa,ZA,Africa,Camps Bay,-33.9017,18.4224,Tier 2,2,S
+58,Cape Town,South Africa,ZA,Africa,Woodstock,-33.9477,18.4369,Tier 2,2,S
+59,Cape Town,South Africa,ZA,Africa,Bo-Kaap,-33.9093,18.4278,Tier 2,2,S
+60,Cape Town,South Africa,ZA,Africa,Sea Point,-33.9086,18.4237,Tier 2,2,S
+61,Mexico City,Mexico,MX,Latin America,All,19.4326,-99.1332,Tier 2,2,N
+62,Mexico City,Mexico,MX,Latin America,Roma Norte,19.434,-99.1375,Tier 2,2,N
+63,Mexico City,Mexico,MX,Latin America,Condesa,19.4041,-99.1567,Tier 2,2,N
+64,Mexico City,Mexico,MX,Latin America,Polanco,19.4045,-99.125,Tier 2,2,N
+65,Mexico City,Mexico,MX,Latin America,Coyoacan,19.4215,-99.1327,Tier 2,2,N
+66,Bali,Indonesia,ID,Asia Pacific,All,-8.3405,115.092,Tier 2,2,S
+67,Bali,Indonesia,ID,Asia Pacific,Seminyak,-8.316,115.077,Tier 2,2,S
+68,Bali,Indonesia,ID,Asia Pacific,Ubud,-8.3459,115.1073,Tier 2,2,S
+69,Bali,Indonesia,ID,Asia Pacific,Canggu,-8.3568,115.0666,Tier 2,2,S
+70,Bali,Indonesia,ID,Asia Pacific,Kuta,-8.3531,115.0717,Tier 2,2,S
+71,Toronto,Canada,CA,North America,All,43.6532,-79.3832,Tier 2,2,N
+72,Toronto,Canada,CA,North America,Downtown,43.679,-79.3647,Tier 2,2,N
+73,Toronto,Canada,CA,North America,Queen West,43.6612,-79.3609,Tier 2,2,N
+74,Toronto,Canada,CA,North America,Yorkville,43.6714,-79.402,Tier 2,2,N
+75,Toronto,Canada,CA,North America,Kensington Market,43.6768,-79.3808,Tier 2,2,N

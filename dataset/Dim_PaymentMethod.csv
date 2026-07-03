@@ -1,0 +1,8 @@
+PaymentMethodKey,PaymentMethod,PaymentCategory
+1,Visa,Credit Card
+2,Mastercard,Credit Card
+3,Amex,Credit Card
+4,Debit Card,Debit
+5,PayPal,Digital Wallet
+6,Apple Pay,Digital Wallet
+7,Google Pay,Digital Wallet

@@ -1,0 +1,501 @@
+PropertyKey,PropertyName,PropertyType,PropertyCategory,RoomType,MaxGuests,Bedrooms,Bathrooms,BaseNightlyRate,PriceCategory,YearListed,CurrentPropertyRating,TotalReviewsAsOf,DaysAvailablePerYear,HostKey,LocationKey
+1,Toronto Boutique Hotel #1,Boutique Hotel,Premium,Entire Home,4,2,2,139.23,Mid-Range,2022,4.4,136,214,117,74
+2,Miami Penthouse #2,Penthouse,Premium,Private Room,6,3,1,399.82,Upscale,2023,3.5,32,207,126,15
+3,Los Angeles Ski Chalet #3,Ski Chalet,Premium,Entire Home,10,5,2,351.78,Upscale,2020,4.3,36,330,67,7
+4,London Studio #4,Studio,Standard,Shared Room,1,1,1,31.76,Budget,2019,4.9,5,213,12,20
+5,New York Tiny House #5,Tiny House,Unique,Entire Home,2,1,1,65.62,Budget,2022,3.6,191,326,12,4
+6,Mexico City Farm Stay #6,Farm Stay,Unique,Entire Home,8,4,3,150.57,Mid-Range,2022,4.8,22,215,190,64
+7,Toronto Cabin #7,Cabin,Unique,Entire Home,4,2,2,165.4,Mid-Range,2020,4.4,36,280,150,74
+8,Barcelona Villa #8,Villa,Luxury,Private Room,11,5,2,650.36,Luxury,2022,4.2,144,318,51,27
+9,Mexico City Boutique Hotel #9,Boutique Hotel,Premium,Entire Home,2,1,1,316.07,Upscale,2024,4.4,90,342,109,65
+10,Mexico City Treehouse #10,Treehouse,Unique,Entire Home,4,2,2,109.98,Mid-Range,2023,4.6,15,223,153,65
+11,New York Ski Chalet #11,Ski Chalet,Premium,Hotel Room,5,2,1,180.63,Upscale,2022,4.2,33,357,27,5
+12,Toronto Glamping Tent #12,Glamping Tent,Unique,Entire Home,2,1,1,118.26,Mid-Range,2021,4.2,64,344,3,72
+13,New York Houseboat #13,Houseboat,Unique,Entire Home,6,3,1,157.89,Mid-Range,2023,3.9,184,256,46,3
+14,Bali Villa #14,Villa,Luxury,Private Room,6,3,1,477.4,Luxury,2022,4.3,181,223,107,69
+15,Dubai Apartment #15,Apartment,Standard,Entire Home,2,1,1,80.94,Mid-Range,2021,4.7,14,301,175,43
+16,Miami House #16,House,Standard,Entire Home,6,3,1,150.48,Mid-Range,2024,4.6,87,346,174,14
+17,Lisbon Villa #17,Villa,Luxury,Private Room,5,2,1,725.38,Luxury,2023,4.8,99,363,182,47
+18,London Ski Chalet #18,Ski Chalet,Premium,Entire Home,9,4,3,261.66,Upscale,2019,4.7,151,322,131,20
+19,Bali Glamping Tent #19,Glamping Tent,Unique,Entire Home,3,1,1,74.64,Budget,2023,4.0,24,310,117,69
+20,New York Tiny House #20,Tiny House,Unique,Entire Home,3,1,1,92.51,Mid-Range,2019,4.6,55,292,113,5
+21,Bangkok Studio #21,Studio,Standard,Entire Home,2,1,1,47.1,Budget,2020,3.5,26,297,164,54
+22,Sydney Beach Resort #22,Beach Resort,Premium,Entire Home,7,3,1,230.38,Upscale,2024,4.8,246,333,144,37
+23,Toronto Luxury Mansion #23,Luxury Mansion,Luxury,Private Room,7,3,1,1465.63,Luxury,2019,4.1,44,308,176,75
+24,Bali Loft #24,Loft,Standard,Entire Home,3,1,1,158.95,Mid-Range,2019,4.0,30,238,155,67
+25,Los Angeles Cabin #25,Cabin,Unique,Entire Home,4,2,2,147.99,Mid-Range,2018,4.8,67,284,43,9
+26,Paris Glamping Tent #26,Glamping Tent,Unique,Entire Home,3,1,1,64.44,Budget,2022,4.9,58,222,174,23
+27,Tokyo Farm Stay #27,Farm Stay,Unique,Hotel Room,5,2,1,118.59,Mid-Range,2020,4.3,35,316,63,34
+28,Paris Apartment #28,Apartment,Standard,Private Room,5,2,2,142.62,Mid-Range,2023,4.9,195,223,16,23
+29,Bali Penthouse #29,Penthouse,Premium,Entire Home,2,1,1,208.24,Upscale,2023,4.2,32,364,12,69
+30,Barcelona Boutique Hotel #30,Boutique Hotel,Premium,Entire Home,3,1,1,217.48,Upscale,2020,4.5,50,227,30,29
+31,Bangkok Eco Lodge #31,Eco Lodge,Unique,Hotel Room,3,1,1,98.3,Mid-Range,2024,4.0,5,266,42,52
+32,Lisbon Luxury Mansion #32,Luxury Mansion,Luxury,Private Room,16,8,5,904.6,Luxury,2019,4.4,117,266,43,48
+33,Bangkok Treehouse #33,Treehouse,Unique,Entire Home,4,2,1,171.55,Mid-Range,2022,4.6,60,249,9,55
+34,Dubai Houseboat #34,Houseboat,Unique,Private Room,4,2,1,121.57,Mid-Range,2021,4.0,58,214,50,43
+35,Mexico City Studio #35,Studio,Standard,Entire Home,1,1,1,48.08,Budget,2024,4.7,6,282,141,63
+36,Bangkok Houseboat #36,Houseboat,Unique,Private Room,5,2,2,134.3,Mid-Range,2021,4.8,13,234,176,52
+37,Mexico City Ski Chalet #37,Ski Chalet,Premium,Entire Home,8,4,3,399.03,Upscale,2023,4.5,26,359,174,62
+38,Los Angeles Apartment #38,Apartment,Standard,Entire Home,2,1,1,113.45,Mid-Range,2023,4.4,43,269,154,9
+39,Dubai Cabin #39,Cabin,Unique,Shared Room,2,1,1,130.26,Mid-Range,2024,4.6,9,323,174,42
+40,Los Angeles Ski Chalet #40,Ski Chalet,Premium,Entire Home,6,3,1,208.63,Upscale,2023,4.8,54,210,4,8
+41,Tokyo Penthouse #41,Penthouse,Premium,Private Room,5,2,2,308.06,Upscale,2024,4.7,76,269,192,35
+42,Tokyo Villa #42,Villa,Luxury,Entire Home,11,5,2,644.95,Luxury,2022,4.2,55,324,83,34
+43,Los Angeles House #43,House,Standard,Entire Home,9,4,2,233.14,Upscale,2022,4.7,82,364,180,7
+44,Toronto Villa #44,Villa,Luxury,Private Room,9,4,3,374.33,Upscale,2021,4.7,39,260,2,73
+45,Sydney Loft #45,Loft,Standard,Private Room,3,1,1,111.32,Mid-Range,2024,4.9,259,343,13,37
+46,Barcelona Farm Stay #46,Farm Stay,Unique,Entire Home,8,4,3,142.01,Mid-Range,2021,4.7,5,362,144,28
+47,Los Angeles Penthouse #47,Penthouse,Premium,Entire Home,3,1,1,364.31,Upscale,2018,4.0,79,362,162,9
+48,Bangkok House #48,House,Standard,Entire Home,8,4,3,215.82,Upscale,2022,4.3,15,298,114,54
+49,Mexico City Luxury Mansion #49,Luxury Mansion,Luxury,Hotel Room,10,5,2,1479.5,Luxury,2020,4.7,37,359,86,62
+50,Miami Penthouse #50,Penthouse,Premium,Hotel Room,5,2,1,405.98,Luxury,2018,4.4,44,237,194,12
+51,Mexico City Apartment #51,Apartment,Standard,Entire Home,4,2,1,120.32,Mid-Range,2022,4.3,56,273,58,62
+52,Mexico City Apartment #52,Apartment,Standard,Entire Home,6,3,1,143.38,Mid-Range,2024,4.0,5,219,195,64
+53,Los Angeles Tiny House #53,Tiny House,Unique,Private Room,2,1,1,117.37,Mid-Range,2023,4.5,79,360,31,10
+54,Barcelona Penthouse #54,Penthouse,Premium,Entire Home,5,2,2,347.17,Upscale,2021,4.2,111,275,116,29
+55,Sydney Farm Stay #55,Farm Stay,Unique,Private Room,8,4,3,174.53,Mid-Range,2018,4.3,5,332,88,39
+56,Sydney Beach Resort #56,Beach Resort,Premium,Entire Home,2,1,1,318.86,Upscale,2023,3.9,9,218,175,40
+57,New York Cabin #57,Cabin,Unique,Private Room,4,2,2,82.85,Mid-Range,2023,4.7,7,336,75,4
+58,Mexico City Studio #58,Studio,Standard,Private Room,1,1,1,55.66,Budget,2019,4.3,6,300,38,62
+59,Paris Treehouse #59,Treehouse,Unique,Private Room,4,2,2,115.4,Mid-Range,2020,4.9,341,365,107,25
+60,Lisbon Houseboat #60,Houseboat,Unique,Entire Home,6,3,2,125.64,Mid-Range,2021,4.3,65,260,17,50
+61,London House #61,House,Standard,Entire Home,6,3,1,142.77,Mid-Range,2023,4.6,5,364,197,17
+62,Bangkok Luxury Mansion #62,Luxury Mansion,Luxury,Entire Home,10,5,2,776.68,Luxury,2023,4.3,83,204,133,55
+63,Lisbon Houseboat #63,Houseboat,Unique,Private Room,5,2,1,213.69,Upscale,2021,4.0,26,328,28,48
+64,Mexico City Studio #64,Studio,Standard,Private Room,1,1,1,56.51,Budget,2020,4.2,280,259,45,65
+65,Mexico City Apartment #65,Apartment,Standard,Entire Home,5,2,2,120.17,Mid-Range,2021,4.5,278,219,5,64
+66,London Houseboat #66,Houseboat,Unique,Hotel Room,3,1,1,145.29,Mid-Range,2021,4.6,79,230,101,19
+67,Los Angeles Glamping Tent #67,Glamping Tent,Unique,Entire Home,2,1,1,97.32,Mid-Range,2019,4.5,240,246,105,10
+68,Lisbon Houseboat #68,Houseboat,Unique,Entire Home,6,3,1,272.48,Upscale,2023,4.1,16,287,30,47
+69,Tokyo Castle #69,Castle,Luxury,Entire Home,4,2,1,877.23,Luxury,2022,4.1,293,233,42,32
+70,Mexico City Treehouse #70,Treehouse,Unique,Shared Room,3,1,1,179.3,Mid-Range,2023,3.8,14,221,200,63
+71,Paris Penthouse #71,Penthouse,Premium,Entire Home,2,1,1,379.49,Upscale,2023,3.4,5,264,154,22
+72,Barcelona Boutique Hotel #72,Boutique Hotel,Premium,Entire Home,3,1,1,316.64,Upscale,2023,4.5,13,314,114,30
+73,Mexico City Tiny House #73,Tiny House,Unique,Entire Home,1,1,1,57.02,Budget,2021,3.4,145,355,113,64
+74,Tokyo Apartment #74,Apartment,Standard,Hotel Room,6,3,1,125.2,Mid-Range,2022,4.2,160,209,176,33
+75,Miami Beach Resort #75,Beach Resort,Premium,Entire Home,7,3,2,244.6,Upscale,2021,4.4,151,270,63,14
+76,Toronto Glamping Tent #76,Glamping Tent,Unique,Entire Home,2,1,1,114.57,Mid-Range,2023,4.8,77,296,43,75
+77,Mexico City Eco Lodge #77,Eco Lodge,Unique,Private Room,4,2,1,190.1,Upscale,2023,4.4,118,267,32,63
+78,Cape Town Glamping Tent #78,Glamping Tent,Unique,Entire Home,2,1,1,85.86,Mid-Range,2020,4.7,167,263,56,60
+79,Toronto Beach Resort #79,Beach Resort,Premium,Entire Home,6,3,1,222.12,Upscale,2023,4.7,19,232,100,74
+80,Dubai Apartment #80,Apartment,Standard,Entire Home,6,3,2,107.32,Mid-Range,2021,4.9,187,266,79,44
+81,Sydney Tiny House #81,Tiny House,Unique,Entire Home,1,1,1,88.4,Mid-Range,2023,4.2,77,269,147,39
+82,London Glamping Tent #82,Glamping Tent,Unique,Shared Room,3,1,1,109.98,Mid-Range,2021,4.8,49,241,193,17
+83,Bali Apartment #83,Apartment,Standard,Entire Home,5,2,1,79.39,Budget,2024,4.9,21,272,163,68
+84,Mexico City Beach Resort #84,Beach Resort,Premium,Entire Home,7,3,2,267.77,Upscale,2021,4.7,181,274,69,63
+85,Toronto Boutique Hotel #85,Boutique Hotel,Premium,Entire Home,2,1,1,259.24,Upscale,2019,4.8,5,216,117,72
+86,Tokyo Eco Lodge #86,Eco Lodge,Unique,Entire Home,3,1,1,161.3,Mid-Range,2018,4.9,10,291,76,33
+87,Bali Ski Chalet #87,Ski Chalet,Premium,Entire Home,7,3,1,366.06,Upscale,2021,4.5,93,293,126,70
+88,New York Luxury Mansion #88,Luxury Mansion,Luxury,Entire Home,15,7,3,759.81,Luxury,2021,4.5,165,343,178,2
+89,Cape Town Luxury Mansion #89,Luxury Mansion,Luxury,Entire Home,10,5,2,894.75,Luxury,2020,4.6,110,363,29,60
+90,Lisbon Castle #90,Castle,Luxury,Entire Home,4,2,1,894.18,Luxury,2022,4.8,77,287,4,50
+91,Barcelona Luxury Mansion #91,Luxury Mansion,Luxury,Private Room,10,5,2,811.58,Luxury,2021,3.5,23,313,191,30
+92,Sydney Glamping Tent #92,Glamping Tent,Unique,Entire Home,3,1,1,126.39,Mid-Range,2024,4.4,9,255,157,38
+93,New York House #93,House,Standard,Entire Home,4,2,1,135.39,Mid-Range,2023,4.9,37,286,66,2
+94,Cape Town Apartment #94,Apartment,Standard,Private Room,3,1,1,65.38,Budget,2022,4.8,10,338,54,57
+95,Barcelona Eco Lodge #95,Eco Lodge,Unique,Entire Home,5,2,2,114.67,Mid-Range,2023,4.3,55,204,18,29
+96,Cape Town Beach Resort #96,Beach Resort,Premium,Entire Home,4,2,1,389.52,Upscale,2018,3.8,45,233,9,59
+97,Sydney Tiny House #97,Tiny House,Unique,Entire Home,3,1,1,111.14,Mid-Range,2024,4.8,67,220,12,40
+98,Dubai Castle #98,Castle,Luxury,Entire Home,12,6,3,1040.82,Luxury,2022,4.6,8,248,18,45
+99,Bangkok Farm Stay #99,Farm Stay,Unique,Entire Home,4,2,2,127.88,Mid-Range,2023,4.9,26,336,56,52
+100,Dubai Castle #100,Castle,Luxury,Hotel Room,8,4,3,1146.82,Luxury,2018,4.1,40,208,101,45
+101,Toronto Penthouse #101,Penthouse,Premium,Entire Home,6,3,1,378.73,Upscale,2020,4.0,212,349,53,72
+102,Los Angeles Glamping Tent #102,Glamping Tent,Unique,Private Room,3,1,1,80.97,Mid-Range,2023,4.3,16,285,188,8
+103,Toronto Beach Resort #103,Beach Resort,Premium,Entire Home,4,2,1,417.54,Luxury,2019,4.9,9,300,62,75
+104,Los Angeles Castle #104,Castle,Luxury,Entire Home,10,5,3,1002.27,Luxury,2023,3.7,52,233,165,8
+105,Tokyo Cabin #105,Cabin,Unique,Entire Home,6,3,1,137.71,Mid-Range,2021,4.3,5,352,12,33
+106,Barcelona Studio #106,Studio,Standard,Entire Home,2,1,1,60.79,Budget,2018,4.0,72,228,200,29
+107,London Penthouse #107,Penthouse,Premium,Entire Home,3,1,1,335.02,Upscale,2020,4.1,142,358,166,18
+108,New York Boutique Hotel #108,Boutique Hotel,Premium,Private Room,4,2,1,132.21,Mid-Range,2020,4.4,108,328,129,2
+109,New York Castle #109,Castle,Luxury,Private Room,12,6,4,848.55,Luxury,2024,4.5,18,207,135,4
+110,Barcelona Treehouse #110,Treehouse,Unique,Entire Home,3,1,1,193.89,Upscale,2020,4.5,59,235,87,28
+111,Miami Treehouse #111,Treehouse,Unique,Entire Home,3,1,1,162.09,Mid-Range,2024,4.7,46,277,43,12
+112,Bangkok Castle #112,Castle,Luxury,Private Room,7,3,1,996.49,Luxury,2023,4.9,55,322,88,52
+113,Cape Town Cabin #113,Cabin,Unique,Private Room,5,2,1,140.28,Mid-Range,2019,4.6,189,312,43,58
+114,Toronto Eco Lodge #114,Eco Lodge,Unique,Shared Room,6,3,2,179.42,Mid-Range,2023,4.1,32,210,196,72
+115,Cape Town Glamping Tent #115,Glamping Tent,Unique,Entire Home,3,1,1,106.68,Mid-Range,2023,4.6,179,236,116,60
+116,Cape Town Castle #116,Castle,Luxury,Entire Home,7,3,2,1063.91,Luxury,2023,4.2,108,241,151,59
+117,Bangkok House #117,House,Standard,Private Room,9,4,2,113.68,Mid-Range,2019,4.8,33,213,2,52
+118,Sydney Luxury Mansion #118,Luxury Mansion,Luxury,Private Room,14,7,3,808.06,Luxury,2022,4.7,102,321,23,37
+119,Lisbon Castle #119,Castle,Luxury,Entire Home,6,3,2,728.12,Luxury,2021,4.6,23,222,190,49
+120,Miami Apartment #120,Apartment,Standard,Hotel Room,6,3,2,69.8,Budget,2024,4.4,40,216,29,14
+121,Bali Penthouse #121,Penthouse,Premium,Entire Home,2,1,1,341.25,Upscale,2020,4.6,56,347,12,70
+122,Sydney Beach Resort #122,Beach Resort,Premium,Private Room,5,2,2,430.32,Luxury,2022,4.4,66,363,30,40
+123,Paris Farm Stay #123,Farm Stay,Unique,Entire Home,6,3,2,71.24,Budget,2024,4.4,68,209,70,24
+124,Toronto Cabin #124,Cabin,Unique,Private Room,2,1,1,137.78,Mid-Range,2024,4.7,335,286,4,73
+125,Lisbon Villa #125,Villa,Luxury,Private Room,11,5,3,613.26,Luxury,2019,4.8,40,295,27,47
+126,Sydney Apartment #126,Apartment,Standard,Hotel Room,5,2,1,130.0,Mid-Range,2022,4.3,32,333,148,37
+127,Bangkok House #127,House,Standard,Hotel Room,4,2,2,100.62,Mid-Range,2023,4.5,34,230,144,55
+128,New York Boutique Hotel #128,Boutique Hotel,Premium,Entire Home,4,2,2,154.34,Mid-Range,2018,4.8,12,207,154,2
+129,Tokyo Eco Lodge #129,Eco Lodge,Unique,Entire Home,6,3,1,207.43,Upscale,2019,4.8,69,319,56,32
+130,Cape Town House #130,House,Standard,Private Room,5,2,2,168.34,Mid-Range,2019,4.5,42,322,98,58
+131,Barcelona Castle #131,Castle,Luxury,Entire Home,10,5,2,1076.61,Luxury,2024,4.7,18,298,138,29
+132,Lisbon Loft #132,Loft,Standard,Private Room,4,2,2,100.66,Mid-Range,2019,4.4,51,303,198,48
+133,Lisbon Loft #133,Loft,Standard,Private Room,3,1,1,123.84,Mid-Range,2020,4.2,59,281,71,49
+134,Paris Penthouse #134,Penthouse,Premium,Hotel Room,4,2,2,371.08,Upscale,2024,4.9,16,260,7,25
+135,Barcelona Luxury Mansion #135,Luxury Mansion,Luxury,Entire Home,12,6,3,1202.22,Luxury,2018,4.4,5,204,101,27
+136,Tokyo Cabin #136,Cabin,Unique,Entire Home,5,2,1,166.56,Mid-Range,2021,4.7,20,201,195,35
+137,Dubai Eco Lodge #137,Eco Lodge,Unique,Entire Home,6,3,1,200.08,Upscale,2022,4.8,128,356,138,42
+138,Bangkok Loft #138,Loft,Standard,Private Room,4,2,2,92.07,Mid-Range,2019,4.8,22,352,28,54
+139,New York Penthouse #139,Penthouse,Premium,Entire Home,2,1,1,418.09,Luxury,2022,4.4,88,270,39,5
+140,Miami Boutique Hotel #140,Boutique Hotel,Premium,Entire Home,2,1,1,123.27,Mid-Range,2023,4.9,7,260,190,15
+141,Lisbon Castle #141,Castle,Luxury,Entire Home,10,5,2,980.8,Luxury,2022,4.8,136,311,117,47
+142,Tokyo Studio #142,Studio,Standard,Private Room,2,1,1,41.55,Budget,2023,4.5,24,350,121,32
+143,Miami Farm Stay #143,Farm Stay,Unique,Private Room,4,2,1,127.19,Mid-Range,2018,4.1,27,223,174,15
+144,Bali Apartment #144,Apartment,Standard,Private Room,6,3,1,144.47,Mid-Range,2023,4.8,5,270,170,68
+145,Mexico City Luxury Mansion #145,Luxury Mansion,Luxury,Private Room,8,4,3,1192.22,Luxury,2019,5.0,12,325,21,63
+146,London House #146,House,Standard,Private Room,6,3,2,121.58,Mid-Range,2020,4.1,196,284,69,18
+147,Mexico City Villa #147,Villa,Luxury,Entire Home,12,6,3,587.32,Luxury,2021,4.7,84,287,108,63
+148,Paris Loft #148,Loft,Standard,Private Room,4,2,1,145.71,Mid-Range,2020,4.6,184,351,194,24
+149,Dubai Glamping Tent #149,Glamping Tent,Unique,Entire Home,3,1,1,104.03,Mid-Range,2023,4.6,15,259,175,44
+150,Bangkok Loft #150,Loft,Standard,Entire Home,4,2,1,73.32,Budget,2022,4.1,5,357,13,53
+151,Barcelona Glamping Tent #151,Glamping Tent,Unique,Entire Home,3,1,1,65.68,Budget,2023,4.7,22,341,12,28
+152,New York Tiny House #152,Tiny House,Unique,Hotel Room,1,1,1,80.71,Mid-Range,2020,4.8,28,363,174,4
+153,Miami Boutique Hotel #153,Boutique Hotel,Premium,Entire Home,3,1,1,240.31,Upscale,2024,4.6,24,338,117,15
+154,Bangkok Houseboat #154,Houseboat,Unique,Private Room,3,1,1,139.47,Mid-Range,2021,4.5,32,316,11,54
+155,Dubai Apartment #155,Apartment,Standard,Entire Home,3,1,1,69.4,Budget,2020,4.3,45,260,169,44
+156,London Luxury Mansion #156,Luxury Mansion,Luxury,Entire Home,8,4,2,1369.89,Luxury,2021,4.8,25,208,174,19
+157,Sydney Apartment #157,Apartment,Standard,Entire Home,5,2,1,85.25,Mid-Range,2022,4.7,11,318,36,38
+158,Bali Boutique Hotel #158,Boutique Hotel,Premium,Entire Home,4,2,2,123.34,Mid-Range,2022,4.8,165,225,191,70
+159,Mexico City Castle #159,Castle,Luxury,Entire Home,11,5,3,796.23,Luxury,2022,4.2,151,235,58,62
+160,Bangkok Villa #160,Villa,Luxury,Shared Room,8,4,2,392.47,Upscale,2022,4.6,5,285,92,52
+161,Barcelona Apartment #161,Apartment,Standard,Hotel Room,2,1,1,106.33,Mid-Range,2023,4.4,197,348,80,30
+162,Barcelona Farm Stay #162,Farm Stay,Unique,Private Room,4,2,2,152.85,Mid-Range,2022,4.6,51,294,154,27
+163,Los Angeles Loft #163,Loft,Standard,Shared Room,2,1,1,86.95,Mid-Range,2022,4.4,5,307,191,8
+164,London Castle #164,Castle,Luxury,Entire Home,12,6,4,990.17,Luxury,2022,3.9,95,278,126,17
+165,Barcelona Tiny House #165,Tiny House,Unique,Entire Home,2,1,1,105.25,Mid-Range,2024,4.8,62,347,180,30
+166,London Cabin #166,Cabin,Unique,Entire Home,4,2,1,132.91,Mid-Range,2024,3.9,76,339,80,18
+167,Sydney Houseboat #167,Houseboat,Unique,Private Room,4,2,2,159.63,Mid-Range,2022,4.5,494,256,175,39
+168,Lisbon Castle #168,Castle,Luxury,Entire Home,10,5,2,685.91,Luxury,2024,4.8,79,292,177,49
+169,Barcelona Villa #169,Villa,Luxury,Shared Room,11,5,3,373.97,Upscale,2023,3.8,21,306,195,30
+170,Miami Cabin #170,Cabin,Unique,Entire Home,6,3,1,180.26,Upscale,2020,4.6,21,297,156,13
+171,Bali Penthouse #171,Penthouse,Premium,Entire Home,2,1,1,366.16,Upscale,2022,4.3,19,365,149,67
+172,Sydney Glamping Tent #172,Glamping Tent,Unique,Private Room,3,1,1,62.56,Budget,2022,4.7,50,237,169,40
+173,Barcelona Ski Chalet #173,Ski Chalet,Premium,Private Room,8,4,2,265.26,Upscale,2022,4.0,228,280,110,29
+174,Barcelona Penthouse #174,Penthouse,Premium,Private Room,4,2,1,281.44,Upscale,2024,4.1,15,343,38,30
+175,Cape Town Houseboat #175,Houseboat,Unique,Private Room,3,1,1,252.29,Upscale,2018,4.5,5,230,69,57
+176,Cape Town Glamping Tent #176,Glamping Tent,Unique,Private Room,4,2,1,71.58,Budget,2022,4.9,13,264,78,57
+177,Mexico City Apartment #177,Apartment,Standard,Private Room,2,1,1,65.96,Budget,2022,4.1,71,217,45,62
+178,Dubai House #178,House,Standard,Private Room,5,2,2,222.94,Upscale,2020,4.2,11,258,116,43
+179,Los Angeles Luxury Mansion #179,Luxury Mansion,Luxury,Hotel Room,7,3,2,612.85,Luxury,2023,4.4,7,313,1,10
+180,Bali Glamping Tent #180,Glamping Tent,Unique,Entire Home,2,1,1,109.85,Mid-Range,2021,4.9,54,351,60,69
+181,Miami House #181,House,Standard,Shared Room,6,3,2,211.21,Upscale,2024,4.2,52,330,34,14
+182,Los Angeles Boutique Hotel #182,Boutique Hotel,Premium,Entire Home,2,1,1,153.9,Mid-Range,2022,4.5,66,224,154,10
+183,Sydney Loft #183,Loft,Standard,Entire Home,3,1,1,129.5,Mid-Range,2022,4.9,152,296,44,40
+184,Dubai Castle #184,Castle,Luxury,Entire Home,12,6,3,767.72,Luxury,2022,4.6,91,300,175,45
+185,Lisbon Boutique Hotel #185,Boutique Hotel,Premium,Hotel Room,3,1,1,233.78,Upscale,2024,4.5,164,305,71,50
+186,London Beach Resort #186,Beach Resort,Premium,Entire Home,4,2,2,195.24,Upscale,2018,4.9,136,320,96,20
+187,Tokyo Studio #187,Studio,Standard,Entire Home,2,1,1,69.43,Budget,2023,4.5,76,219,152,32
+188,Paris Treehouse #188,Treehouse,Unique,Entire Home,2,1,1,105.69,Mid-Range,2022,4.4,62,276,43,25
+189,Tokyo Luxury Mansion #189,Luxury Mansion,Luxury,Entire Home,9,4,3,1163.46,Luxury,2024,4.3,263,360,10,34
+190,Miami Apartment #190,Apartment,Standard,Entire Home,3,1,1,107.0,Mid-Range,2020,4.9,221,238,65,13
+191,Paris Farm Stay #191,Farm Stay,Unique,Private Room,4,2,2,73.05,Budget,2023,4.3,5,214,9,25
+192,Los Angeles Loft #192,Loft,Standard,Entire Home,4,2,1,98.25,Mid-Range,2022,3.6,164,280,116,7
+193,Mexico City Ski Chalet #193,Ski Chalet,Premium,Private Room,6,3,2,358.08,Upscale,2022,4.2,5,263,42,65
+194,Barcelona Boutique Hotel #194,Boutique Hotel,Premium,Hotel Room,4,2,2,322.27,Upscale,2021,4.9,47,300,43,30
+195,Mexico City Boutique Hotel #195,Boutique Hotel,Premium,Hotel Room,3,1,1,189.2,Upscale,2024,4.5,91,225,157,62
+196,Barcelona Tiny House #196,Tiny House,Unique,Entire Home,3,1,1,98.89,Mid-Range,2022,4.6,43,280,92,29
+197,Cape Town Loft #197,Loft,Standard,Entire Home,4,2,1,79.97,Budget,2021,4.8,179,296,102,58
+198,Dubai Glamping Tent #198,Glamping Tent,Unique,Entire Home,2,1,1,61.87,Budget,2018,4.5,36,334,116,45
+199,Bali Luxury Mansion #199,Luxury Mansion,Luxury,Hotel Room,9,4,2,1273.36,Luxury,2021,4.0,162,237,12,67
+200,Lisbon Studio #200,Studio,Standard,Entire Home,2,1,1,41.61,Budget,2022,4.3,78,213,49,50
+201,Barcelona Ski Chalet #201,Ski Chalet,Premium,Entire Home,5,2,2,382.77,Upscale,2024,4.2,9,319,164,29
+202,Tokyo Cabin #202,Cabin,Unique,Private Room,2,1,1,90.76,Mid-Range,2021,4.7,54,325,131,35
+203,Bangkok Cabin #203,Cabin,Unique,Hotel Room,2,1,1,146.68,Mid-Range,2024,4.7,29,343,79,52
+204,Cape Town Eco Lodge #204,Eco Lodge,Unique,Entire Home,6,3,2,149.51,Mid-Range,2024,4.4,52,263,106,59
+205,New York Eco Lodge #205,Eco Lodge,Unique,Shared Room,6,3,1,178.0,Mid-Range,2023,4.4,121,315,175,3
+206,Toronto Ski Chalet #206,Ski Chalet,Premium,Hotel Room,8,4,2,386.85,Upscale,2018,4.6,345,253,73,74
+207,Bangkok Tiny House #207,Tiny House,Unique,Entire Home,3,1,1,77.2,Budget,2022,4.8,65,344,197,53
+208,Barcelona Luxury Mansion #208,Luxury Mansion,Luxury,Entire Home,13,6,4,590.22,Luxury,2021,4.2,6,322,28,30
+209,Toronto Penthouse #209,Penthouse,Premium,Entire Home,2,1,1,244.58,Upscale,2021,4.3,128,349,12,73
+210,Cape Town Loft #210,Loft,Standard,Entire Home,2,1,1,139.18,Mid-Range,2020,4.5,98,220,72,60
+211,Dubai Boutique Hotel #211,Boutique Hotel,Premium,Entire Home,4,2,1,320.47,Upscale,2019,4.6,100,248,160,44
+212,London House #212,House,Standard,Private Room,9,4,2,222.4,Upscale,2019,3.9,180,239,68,17
+213,Bali Castle #213,Castle,Luxury,Entire Home,11,5,3,1171.09,Luxury,2018,4.6,59,302,125,70
+214,Toronto Eco Lodge #214,Eco Lodge,Unique,Private Room,5,2,2,156.74,Mid-Range,2021,4.3,13,311,154,75
+215,Sydney Studio #215,Studio,Standard,Private Room,2,1,1,36.45,Budget,2020,4.2,16,222,198,39
+216,Lisbon Eco Lodge #216,Eco Lodge,Unique,Entire Home,3,1,1,106.78,Mid-Range,2021,4.2,101,229,82,49
+217,Paris Glamping Tent #217,Glamping Tent,Unique,Entire Home,4,2,1,70.86,Budget,2023,4.4,5,210,79,22
+218,Bali Houseboat #218,Houseboat,Unique,Private Room,3,1,1,118.97,Mid-Range,2023,4.6,44,201,162,70
+219,Paris Glamping Tent #219,Glamping Tent,Unique,Entire Home,2,1,1,135.13,Mid-Range,2024,4.7,161,313,11,24
+220,Dubai Cabin #220,Cabin,Unique,Private Room,5,2,2,172.42,Mid-Range,2024,4.0,165,341,100,43
+221,Barcelona Penthouse #221,Penthouse,Premium,Entire Home,3,1,1,416.47,Luxury,2022,4.1,194,299,70,29
+222,London Cabin #222,Cabin,Unique,Entire Home,6,3,1,142.46,Mid-Range,2024,4.8,11,266,51,18
+223,Bangkok Houseboat #223,Houseboat,Unique,Entire Home,4,2,1,163.81,Mid-Range,2023,4.4,284,333,147,53
+224,London Glamping Tent #224,Glamping Tent,Unique,Entire Home,2,1,1,69.47,Budget,2024,4.6,163,349,131,17
+225,Cape Town Eco Lodge #225,Eco Lodge,Unique,Hotel Room,5,2,1,172.74,Mid-Range,2024,4.9,23,294,60,57
+226,Los Angeles House #226,House,Standard,Entire Home,4,2,1,190.24,Upscale,2024,3.7,280,278,93,10
+227,Sydney Penthouse #227,Penthouse,Premium,Private Room,4,2,2,264.67,Upscale,2023,4.3,141,314,30,40
+228,Mexico City Cabin #228,Cabin,Unique,Entire Home,4,2,1,183.96,Upscale,2020,3.9,14,358,184,65
+229,Lisbon Treehouse #229,Treehouse,Unique,Entire Home,4,2,2,149.22,Mid-Range,2021,4.2,131,211,33,47
+230,Tokyo Eco Lodge #230,Eco Lodge,Unique,Entire Home,3,1,1,202.06,Upscale,2021,4.8,25,304,131,35
+231,Miami Tiny House #231,Tiny House,Unique,Hotel Room,2,1,1,54.12,Budget,2022,4.3,10,329,114,15
+232,Barcelona Villa #232,Villa,Luxury,Entire Home,5,2,2,774.68,Luxury,2021,4.5,5,362,186,27
+233,Barcelona Houseboat #233,Houseboat,Unique,Hotel Room,4,2,2,136.62,Mid-Range,2024,4.2,57,297,120,30
+234,Bali Beach Resort #234,Beach Resort,Premium,Entire Home,2,1,1,407.46,Luxury,2024,4.9,29,287,55,68
+235,Paris Boutique Hotel #235,Boutique Hotel,Premium,Private Room,4,2,2,345.32,Upscale,2023,4.3,7,337,117,23
+236,Los Angeles Loft #236,Loft,Standard,Private Room,4,2,1,140.86,Mid-Range,2020,3.8,94,205,59,7
+237,London Boutique Hotel #237,Boutique Hotel,Premium,Private Room,2,1,1,276.53,Upscale,2019,4.3,76,249,154,17
+238,Los Angeles Tiny House #238,Tiny House,Unique,Entire Home,3,1,1,54.58,Budget,2023,4.9,93,213,86,7
+239,Paris Ski Chalet #239,Ski Chalet,Premium,Hotel Room,6,3,2,258.14,Upscale,2019,4.6,84,346,100,23
+240,Cape Town Studio #240,Studio,Standard,Entire Home,2,1,1,69.61,Budget,2020,4.4,66,287,86,57
+241,London Apartment #241,Apartment,Standard,Entire Home,6,3,1,133.95,Mid-Range,2021,4.5,88,360,168,20
+242,Dubai Luxury Mansion #242,Luxury Mansion,Luxury,Private Room,13,6,4,565.79,Luxury,2023,4.4,136,206,135,45
+243,Los Angeles Castle #243,Castle,Luxury,Entire Home,11,5,2,813.77,Luxury,2018,4.6,36,279,12,9
+244,Barcelona Luxury Mansion #244,Luxury Mansion,Luxury,Private Room,14,7,3,1013.13,Luxury,2021,4.7,21,250,63,29
+245,Los Angeles Farm Stay #245,Farm Stay,Unique,Entire Home,6,3,2,140.46,Mid-Range,2020,4.2,49,200,117,7
+246,London Glamping Tent #246,Glamping Tent,Unique,Entire Home,2,1,1,122.39,Mid-Range,2019,4.6,5,312,145,18
+247,Barcelona Farm Stay #247,Farm Stay,Unique,Hotel Room,5,2,2,139.45,Mid-Range,2024,4.9,61,205,126,30
+248,Los Angeles Cabin #248,Cabin,Unique,Private Room,3,1,1,125.47,Mid-Range,2022,3.7,249,295,128,10
+249,London Ski Chalet #249,Ski Chalet,Premium,Hotel Room,9,4,2,299.89,Upscale,2023,4.3,209,357,184,20
+250,Toronto Loft #250,Loft,Standard,Entire Home,4,2,1,85.07,Mid-Range,2024,4.8,53,315,178,72
+251,Toronto Glamping Tent #251,Glamping Tent,Unique,Entire Home,2,1,1,95.63,Mid-Range,2021,4.8,61,319,154,72
+252,Barcelona Luxury Mansion #252,Luxury Mansion,Luxury,Private Room,14,7,3,908.95,Luxury,2019,4.2,42,292,174,27
+253,Bangkok Apartment #253,Apartment,Standard,Entire Home,4,2,1,109.14,Mid-Range,2022,4.7,59,331,60,55
+254,Cape Town Cabin #254,Cabin,Unique,Entire Home,6,3,2,183.86,Upscale,2024,4.2,263,207,77,59
+255,Paris Beach Resort #255,Beach Resort,Premium,Shared Room,8,4,2,217.52,Upscale,2024,4.1,80,239,153,25
+256,Toronto Ski Chalet #256,Ski Chalet,Premium,Private Room,6,3,1,292.05,Upscale,2018,4.3,20,354,43,74
+257,Toronto Eco Lodge #257,Eco Lodge,Unique,Entire Home,5,2,1,93.49,Mid-Range,2019,4.8,184,307,46,74
+258,Toronto Eco Lodge #258,Eco Lodge,Unique,Entire Home,4,2,1,186.61,Upscale,2021,4.5,138,302,181,73
+259,Toronto Glamping Tent #259,Glamping Tent,Unique,Hotel Room,3,1,1,107.33,Mid-Range,2022,4.5,48,246,165,72
+260,London House #260,House,Standard,Hotel Room,8,4,3,159.03,Mid-Range,2021,4.7,19,242,15,20
+261,New York Boutique Hotel #261,Boutique Hotel,Premium,Entire Home,2,1,1,167.7,Mid-Range,2022,4.3,63,262,134,3
+262,Bali Castle #262,Castle,Luxury,Private Room,8,4,2,512.2,Luxury,2020,4.4,352,208,174,68
+263,Bali Treehouse #263,Treehouse,Unique,Private Room,2,1,1,105.94,Mid-Range,2018,4.8,101,203,189,68
+264,Los Angeles Ski Chalet #264,Ski Chalet,Premium,Private Room,6,3,1,355.13,Upscale,2020,4.6,25,227,116,7
+265,Bangkok Beach Resort #265,Beach Resort,Premium,Entire Home,2,1,1,267.31,Upscale,2023,4.8,35,345,174,53
+266,Barcelona Tiny House #266,Tiny House,Unique,Entire Home,3,1,1,67.64,Budget,2020,4.5,21,357,49,27
+267,Mexico City House #267,House,Standard,Private Room,4,2,2,146.33,Mid-Range,2023,4.7,31,210,144,62
+268,Bali Houseboat #268,Houseboat,Unique,Entire Home,4,2,2,242.52,Upscale,2022,4.7,50,216,89,67
+269,Bangkok Eco Lodge #269,Eco Lodge,Unique,Entire Home,3,1,1,99.1,Mid-Range,2022,4.6,93,277,43,52
+270,London Penthouse #270,Penthouse,Premium,Hotel Room,5,2,1,372.93,Upscale,2023,4.7,112,276,93,17
+271,Paris Treehouse #271,Treehouse,Unique,Private Room,2,1,1,98.34,Mid-Range,2022,4.1,21,306,10,22
+272,Sydney Villa #272,Villa,Luxury,Entire Home,8,4,2,785.25,Luxury,2023,4.5,58,308,142,40
+273,Bali Glamping Tent #273,Glamping Tent,Unique,Entire Home,3,1,1,81.81,Mid-Range,2022,4.8,139,248,55,67
+274,Cape Town Luxury Mansion #274,Luxury Mansion,Luxury,Entire Home,8,4,3,665.82,Luxury,2018,4.7,7,243,135,57
+275,Cape Town Eco Lodge #275,Eco Lodge,Unique,Entire Home,3,1,1,90.21,Mid-Range,2022,4.9,47,254,24,57
+276,Mexico City Tiny House #276,Tiny House,Unique,Private Room,1,1,1,64.07,Budget,2022,4.2,387,225,126,65
+277,New York Studio #277,Studio,Standard,Private Room,1,1,1,32.44,Budget,2024,4.4,168,261,124,2
+278,New York Beach Resort #278,Beach Resort,Premium,Entire Home,2,1,1,359.57,Upscale,2022,4.2,6,248,134,5
+279,Bali Studio #279,Studio,Standard,Hotel Room,2,1,1,69.45,Budget,2023,4.4,297,275,35,67
+280,Toronto Farm Stay #280,Farm Stay,Unique,Shared Room,8,4,2,148.31,Mid-Range,2019,4.3,204,207,120,72
+281,Tokyo Tiny House #281,Tiny House,Unique,Entire Home,3,1,1,115.03,Mid-Range,2023,4.5,55,296,182,32
+282,Bali Villa #282,Villa,Luxury,Private Room,7,3,1,626.96,Luxury,2021,4.9,5,351,44,69
+283,Tokyo Treehouse #283,Treehouse,Unique,Entire Home,2,1,1,102.78,Mid-Range,2023,4.7,45,237,56,35
+284,Mexico City Penthouse #284,Penthouse,Premium,Private Room,6,3,1,243.76,Upscale,2023,5.0,81,253,9,65
+285,Bali Glamping Tent #285,Glamping Tent,Unique,Entire Home,2,1,1,123.04,Mid-Range,2020,4.4,5,249,60,70
+286,Mexico City Treehouse #286,Treehouse,Unique,Entire Home,4,2,1,127.25,Mid-Range,2023,4.8,5,237,43,62
+287,Bali Villa #287,Villa,Luxury,Entire Home,6,3,1,775.2,Luxury,2021,4.6,5,277,8,68
+288,Cape Town Tiny House #288,Tiny House,Unique,Entire Home,3,1,1,95.7,Mid-Range,2020,4.8,59,224,14,57
+289,Cape Town Tiny House #289,Tiny House,Unique,Hotel Room,2,1,1,76.88,Budget,2022,4.9,42,349,121,57
+290,Los Angeles Treehouse #290,Treehouse,Unique,Private Room,4,2,1,165.65,Mid-Range,2019,4.1,43,265,120,10
+291,Paris Apartment #291,Apartment,Standard,Entire Home,6,3,1,67.61,Budget,2023,4.7,19,211,94,25
+292,Bali Glamping Tent #292,Glamping Tent,Unique,Entire Home,3,1,1,63.31,Budget,2019,4.9,48,265,174,69
+293,London Luxury Mansion #293,Luxury Mansion,Luxury,Entire Home,8,4,2,1440.2,Luxury,2018,4.4,31,231,104,18
+294,Los Angeles Treehouse #294,Treehouse,Unique,Entire Home,4,2,2,93.2,Mid-Range,2022,5.0,49,325,86,7
+295,Bali House #295,House,Standard,Private Room,8,4,3,179.34,Mid-Range,2018,4.6,46,331,105,70
+296,Lisbon Cabin #296,Cabin,Unique,Entire Home,4,2,2,158.91,Mid-Range,2024,4.8,86,333,107,47
+297,Paris Glamping Tent #297,Glamping Tent,Unique,Shared Room,2,1,1,87.47,Mid-Range,2022,4.2,58,331,116,25
+298,Lisbon Treehouse #298,Treehouse,Unique,Entire Home,2,1,1,163.75,Mid-Range,2018,4.6,5,234,124,50
+299,Sydney Houseboat #299,Houseboat,Unique,Entire Home,6,3,1,163.59,Mid-Range,2024,4.7,5,364,42,40
+300,Sydney Houseboat #300,Houseboat,Unique,Entire Home,2,1,1,248.63,Upscale,2020,4.7,34,335,30,38
+301,Toronto Houseboat #301,Houseboat,Unique,Entire Home,5,2,2,261.73,Upscale,2019,4.9,8,290,102,74
+302,Cape Town Luxury Mansion #302,Luxury Mansion,Luxury,Shared Room,13,6,4,505.81,Luxury,2023,4.9,6,232,2,58
+303,Tokyo Ski Chalet #303,Ski Chalet,Premium,Private Room,10,5,2,337.77,Upscale,2021,4.3,38,274,73,33
+304,London Penthouse #304,Penthouse,Premium,Private Room,5,2,1,345.78,Upscale,2020,4.2,82,233,12,20
+305,Toronto Villa #305,Villa,Luxury,Hotel Room,7,3,2,319.18,Upscale,2023,4.5,73,277,172,75
+306,Barcelona House #306,House,Standard,Entire Home,4,2,2,140.39,Mid-Range,2021,4.7,10,277,64,29
+307,Dubai House #307,House,Standard,Entire Home,9,4,2,114.53,Mid-Range,2018,4.8,75,248,122,45
+308,Los Angeles Farm Stay #308,Farm Stay,Unique,Hotel Room,5,2,1,147.51,Mid-Range,2024,4.1,174,217,30,7
+309,Dubai Eco Lodge #309,Eco Lodge,Unique,Hotel Room,6,3,2,144.47,Mid-Range,2023,4.5,149,298,60,42
+310,Paris Treehouse #310,Treehouse,Unique,Entire Home,4,2,2,173.52,Mid-Range,2022,4.5,147,243,139,23
+311,New York Glamping Tent #311,Glamping Tent,Unique,Entire Home,2,1,1,64.11,Budget,2023,4.0,63,304,187,4
+312,Bali Penthouse #312,Penthouse,Premium,Entire Home,6,3,2,297.39,Upscale,2020,4.6,136,268,116,67
+313,Mexico City Farm Stay #313,Farm Stay,Unique,Private Room,5,2,1,133.98,Mid-Range,2023,4.0,62,205,199,62
+314,Tokyo Penthouse #314,Penthouse,Premium,Entire Home,2,1,1,248.88,Upscale,2023,4.9,93,364,116,33
+315,Paris Apartment #315,Apartment,Standard,Private Room,6,3,2,71.9,Budget,2019,4.0,49,214,103,23
+316,Los Angeles Treehouse #316,Treehouse,Unique,Private Room,4,2,2,163.04,Mid-Range,2020,4.6,8,298,190,10
+317,London House #317,House,Standard,Hotel Room,4,2,2,173.77,Mid-Range,2019,4.5,105,277,197,19
+318,Toronto Penthouse #318,Penthouse,Premium,Entire Home,4,2,2,304.52,Upscale,2019,4.7,64,282,80,74
+319,Barcelona Cabin #319,Cabin,Unique,Entire Home,5,2,1,101.82,Mid-Range,2021,4.8,36,348,175,27
+320,Mexico City Luxury Mansion #320,Luxury Mansion,Luxury,Private Room,11,5,2,1026.95,Luxury,2024,4.7,448,341,30,65
+321,New York Luxury Mansion #321,Luxury Mansion,Luxury,Private Room,16,8,4,742.5,Luxury,2019,4.2,71,236,174,5
+322,Bali Loft #322,Loft,Standard,Entire Home,2,1,1,92.05,Mid-Range,2024,3.7,77,208,191,68
+323,Bali Tiny House #323,Tiny House,Unique,Entire Home,3,1,1,85.23,Mid-Range,2021,4.5,5,214,156,68
+324,Dubai Glamping Tent #324,Glamping Tent,Unique,Private Room,2,1,1,95.31,Mid-Range,2020,4.6,90,241,175,45
+325,New York Treehouse #325,Treehouse,Unique,Entire Home,3,1,1,92.78,Mid-Range,2024,4.5,6,272,171,2
+326,Tokyo Villa #326,Villa,Luxury,Entire Home,6,3,2,550.11,Luxury,2019,4.4,124,318,175,33
+327,Cape Town Loft #327,Loft,Standard,Entire Home,4,2,2,149.67,Mid-Range,2018,4.7,45,299,39,58
+328,Los Angeles Glamping Tent #328,Glamping Tent,Unique,Private Room,3,1,1,78.79,Budget,2022,4.6,500,290,173,7
+329,Sydney Loft #329,Loft,Standard,Private Room,3,1,1,76.4,Budget,2022,4.5,123,359,63,38
+330,Dubai Ski Chalet #330,Ski Chalet,Premium,Private Room,4,2,1,243.42,Upscale,2020,4.4,67,318,47,42
+331,Dubai Loft #331,Loft,Standard,Entire Home,2,1,1,101.4,Mid-Range,2022,4.8,5,339,27,44
+332,London Cabin #332,Cabin,Unique,Entire Home,5,2,1,193.82,Upscale,2019,4.8,28,217,137,18
+333,Cape Town Boutique Hotel #333,Boutique Hotel,Premium,Entire Home,3,1,1,213.17,Upscale,2024,4.7,147,311,29,58
+334,Bali Beach Resort #334,Beach Resort,Premium,Entire Home,8,4,3,426.4,Luxury,2019,4.7,11,304,174,67
+335,Sydney Boutique Hotel #335,Boutique Hotel,Premium,Entire Home,2,1,1,239.76,Upscale,2024,4.6,104,347,118,37
+336,Paris Studio #336,Studio,Standard,Entire Home,2,1,1,44.81,Budget,2021,4.6,111,245,150,25
+337,Tokyo Treehouse #337,Treehouse,Unique,Entire Home,4,2,1,151.39,Mid-Range,2023,4.7,22,307,61,32
+338,Tokyo Farm Stay #338,Farm Stay,Unique,Entire Home,7,3,2,94.52,Mid-Range,2023,4.7,47,201,36,32
+339,Mexico City Luxury Mansion #339,Luxury Mansion,Luxury,Entire Home,15,7,3,532.67,Luxury,2024,4.2,5,299,123,64
+340,Miami Tiny House #340,Tiny House,Unique,Entire Home,3,1,1,78.22,Budget,2018,4.2,34,202,141,14
+341,Toronto Cabin #341,Cabin,Unique,Private Room,3,1,1,83.34,Mid-Range,2024,4.1,5,360,72,74
+342,Los Angeles Studio #342,Studio,Standard,Entire Home,1,1,1,55.54,Budget,2018,4.6,23,360,167,9
+343,Toronto Loft #343,Loft,Standard,Entire Home,2,1,1,88.93,Mid-Range,2019,4.1,286,265,191,72
+344,New York House #344,House,Standard,Entire Home,4,2,2,128.93,Mid-Range,2023,4.5,20,275,117,3
+345,Dubai Castle #345,Castle,Luxury,Entire Home,7,3,2,996.16,Luxury,2022,4.7,9,269,175,42
+346,Tokyo Ski Chalet #346,Ski Chalet,Premium,Private Room,8,4,2,305.73,Upscale,2019,4.7,62,282,121,35
+347,Los Angeles Luxury Mansion #347,Luxury Mansion,Luxury,Entire Home,13,6,4,1290.9,Luxury,2020,4.8,233,254,81,7
+348,Cape Town Houseboat #348,Houseboat,Unique,Entire Home,2,1,1,139.14,Mid-Range,2019,3.6,63,283,120,58
+349,New York Villa #349,Villa,Luxury,Entire Home,5,2,2,418.21,Luxury,2023,4.9,5,302,64,3
+350,Lisbon Loft #350,Loft,Standard,Entire Home,3,1,1,120.08,Mid-Range,2020,4.6,32,222,152,50
+351,Bali Farm Stay #351,Farm Stay,Unique,Private Room,4,2,1,149.65,Mid-Range,2019,3.9,169,237,114,67
+352,Dubai Luxury Mansion #352,Luxury Mansion,Luxury,Private Room,7,3,1,1136.9,Luxury,2023,4.2,118,219,103,43
+353,London Eco Lodge #353,Eco Lodge,Unique,Entire Home,6,3,1,97.83,Mid-Range,2024,4.6,8,298,135,18
+354,Mexico City Castle #354,Castle,Luxury,Entire Home,7,3,2,1094.29,Luxury,2018,4.4,267,335,53,63
+355,Dubai Castle #355,Castle,Luxury,Entire Home,5,2,2,681.57,Luxury,2020,4.8,68,248,159,45
+356,Lisbon Villa #356,Villa,Luxury,Entire Home,8,4,2,388.32,Upscale,2024,4.5,60,303,97,49
+357,Bali Villa #357,Villa,Luxury,Entire Home,5,2,2,496.44,Luxury,2024,4.7,155,261,42,67
+358,Miami Tiny House #358,Tiny House,Unique,Entire Home,2,1,1,72.06,Budget,2024,4.2,18,320,68,15
+359,Bangkok House #359,House,Standard,Entire Home,8,4,3,106.78,Mid-Range,2018,4.6,6,290,76,55
+360,Mexico City Penthouse #360,Penthouse,Premium,Shared Room,3,1,1,413.05,Luxury,2021,4.7,43,222,152,63
+361,Los Angeles Farm Stay #361,Farm Stay,Unique,Entire Home,6,3,2,171.27,Mid-Range,2024,4.6,14,231,189,9
+362,Mexico City Luxury Mansion #362,Luxury Mansion,Luxury,Entire Home,16,8,4,1295.33,Luxury,2023,4.8,176,203,21,64
+363,Lisbon Castle #363,Castle,Luxury,Entire Home,12,6,4,432.76,Luxury,2019,4.6,136,250,117,48
+364,London Luxury Mansion #364,Luxury Mansion,Luxury,Entire Home,15,7,3,1085.22,Luxury,2020,4.6,137,306,12,19
+365,Paris Treehouse #365,Treehouse,Unique,Entire Home,3,1,1,103.94,Mid-Range,2022,4.2,32,343,146,25
+366,Mexico City Studio #366,Studio,Standard,Entire Home,1,1,1,68.3,Budget,2022,4.7,21,332,57,62
+367,Paris Castle #367,Castle,Luxury,Entire Home,7,3,2,1071.36,Luxury,2019,4.7,84,363,169,23
+368,Toronto Cabin #368,Cabin,Unique,Entire Home,3,1,1,116.11,Mid-Range,2021,3.5,309,231,43,75
+369,Bali Penthouse #369,Penthouse,Premium,Hotel Room,2,1,1,321.37,Upscale,2022,4.1,92,274,143,67
+370,Sydney Penthouse #370,Penthouse,Premium,Hotel Room,2,1,1,400.26,Luxury,2023,4.6,82,358,2,40
+371,Miami Castle #371,Castle,Luxury,Hotel Room,5,2,2,434.11,Luxury,2022,3.8,5,235,81,12
+372,Toronto Boutique Hotel #372,Boutique Hotel,Premium,Private Room,2,1,1,300.54,Upscale,2022,5.0,116,303,91,75
+373,Miami Loft #373,Loft,Standard,Shared Room,4,2,1,74.04,Budget,2018,4.2,88,218,118,14
+374,Bali Castle #374,Castle,Luxury,Private Room,11,5,2,1010.68,Luxury,2021,4.2,159,335,95,68
+375,Bangkok Farm Stay #375,Farm Stay,Unique,Entire Home,6,3,2,79.46,Budget,2022,4.7,200,291,43,54
+376,Sydney Treehouse #376,Treehouse,Unique,Private Room,2,1,1,182.41,Upscale,2024,4.6,112,264,122,37
+377,Bali Villa #377,Villa,Luxury,Entire Home,4,2,1,651.64,Luxury,2018,4.9,26,307,7,70
+378,New York Boutique Hotel #378,Boutique Hotel,Premium,Shared Room,3,1,1,166.12,Mid-Range,2024,4.5,8,322,82,5
+379,New York Cabin #379,Cabin,Unique,Entire Home,4,2,1,112.46,Mid-Range,2021,4.3,72,296,92,4
+380,Miami Cabin #380,Cabin,Unique,Entire Home,4,2,1,131.57,Mid-Range,2024,4.0,186,203,192,12
+381,Miami Glamping Tent #381,Glamping Tent,Unique,Entire Home,4,2,1,133.14,Mid-Range,2022,3.9,16,291,127,12
+382,Barcelona Glamping Tent #382,Glamping Tent,Unique,Entire Home,4,2,1,99.92,Mid-Range,2021,4.7,69,341,41,30
+383,Mexico City Farm Stay #383,Farm Stay,Unique,Private Room,7,3,2,83.5,Mid-Range,2024,4.3,142,298,40,64
+384,Sydney Eco Lodge #384,Eco Lodge,Unique,Entire Home,4,2,1,92.45,Mid-Range,2021,4.5,168,359,126,37
+385,Toronto Luxury Mansion #385,Luxury Mansion,Luxury,Private Room,8,4,2,1365.74,Luxury,2020,4.7,118,270,86,75
+386,Paris Loft #386,Loft,Standard,Private Room,3,1,1,159.89,Mid-Range,2021,4.5,79,204,45,24
+387,Barcelona Castle #387,Castle,Luxury,Entire Home,8,4,2,407.1,Luxury,2020,4.5,8,244,99,29
+388,London Cabin #388,Cabin,Unique,Private Room,6,3,1,184.55,Upscale,2022,3.8,80,289,90,19
+389,Dubai House #389,House,Standard,Entire Home,6,3,2,111.62,Mid-Range,2022,4.7,5,275,116,42
+390,Toronto Studio #390,Studio,Standard,Entire Home,1,1,1,36.41,Budget,2021,4.7,75,220,190,75
+391,Lisbon Loft #391,Loft,Standard,Hotel Room,4,2,2,156.28,Mid-Range,2020,3.8,5,292,33,47
+392,Los Angeles Glamping Tent #392,Glamping Tent,Unique,Private Room,4,2,1,101.02,Mid-Range,2024,3.6,57,262,116,10
+393,Lisbon Luxury Mansion #393,Luxury Mansion,Luxury,Private Room,8,4,3,1174.11,Luxury,2020,4.4,76,341,37,49
+394,New York Eco Lodge #394,Eco Lodge,Unique,Entire Home,4,2,2,186.57,Upscale,2022,4.5,54,357,111,4
+395,Cape Town House #395,House,Standard,Entire Home,9,4,3,249.12,Upscale,2023,4.2,42,316,48,60
+396,Cape Town Villa #396,Villa,Luxury,Entire Home,10,5,2,460.22,Luxury,2018,4.4,138,253,152,59
+397,Lisbon Luxury Mansion #397,Luxury Mansion,Luxury,Entire Home,10,5,2,1019.13,Luxury,2020,4.8,5,330,34,50
+398,Toronto Tiny House #398,Tiny House,Unique,Hotel Room,2,1,1,51.91,Budget,2021,4.7,48,310,180,73
+399,Paris Eco Lodge #399,Eco Lodge,Unique,Shared Room,2,1,1,124.2,Mid-Range,2019,4.6,5,333,186,23
+400,Bali Ski Chalet #400,Ski Chalet,Premium,Entire Home,7,3,1,197.6,Upscale,2024,4.0,90,254,180,68
+401,Lisbon Studio #401,Studio,Standard,Entire Home,1,1,1,47.37,Budget,2022,4.4,195,361,169,50
+402,Paris Villa #402,Villa,Luxury,Entire Home,11,5,2,598.92,Luxury,2023,4.7,186,323,6,24
+403,New York Eco Lodge #403,Eco Lodge,Unique,Private Room,4,2,2,168.14,Mid-Range,2023,4.8,43,286,25,3
+404,Lisbon Apartment #404,Apartment,Standard,Entire Home,6,3,1,87.77,Mid-Range,2023,4.1,10,332,144,47
+405,Miami Farm Stay #405,Farm Stay,Unique,Entire Home,6,3,2,109.83,Mid-Range,2023,4.4,149,210,182,14
+406,Bangkok Tiny House #406,Tiny House,Unique,Entire Home,2,1,1,69.82,Budget,2019,4.2,29,350,61,52
+407,Paris Villa #407,Villa,Luxury,Private Room,11,5,3,397.14,Upscale,2022,3.7,155,323,12,25
+408,London Penthouse #408,Penthouse,Premium,Entire Home,5,2,1,472.3,Luxury,2023,4.9,37,285,66,20
+409,Los Angeles Cabin #409,Cabin,Unique,Hotel Room,3,1,1,177.16,Mid-Range,2024,3.9,14,209,95,9
+410,Bali Ski Chalet #410,Ski Chalet,Premium,Entire Home,6,3,1,322.25,Upscale,2021,4.8,83,203,141,70
+411,London Tiny House #411,Tiny House,Unique,Entire Home,1,1,1,86.4,Mid-Range,2022,4.5,29,357,146,17
+412,Paris Beach Resort #412,Beach Resort,Premium,Entire Home,7,3,2,332.23,Upscale,2019,4.9,354,320,92,24
+413,Cape Town Loft #413,Loft,Standard,Entire Home,4,2,1,159.4,Mid-Range,2024,4.9,5,270,19,57
+414,Lisbon Penthouse #414,Penthouse,Premium,Shared Room,3,1,1,446.23,Luxury,2019,4.5,5,333,101,48
+415,Lisbon Villa #415,Villa,Luxury,Private Room,6,3,1,465.08,Luxury,2024,4.6,184,213,171,48
+416,Bangkok Cabin #416,Cabin,Unique,Entire Home,2,1,1,141.4,Mid-Range,2024,4.9,73,362,174,54
+417,Dubai Boutique Hotel #417,Boutique Hotel,Premium,Private Room,3,1,1,283.61,Upscale,2021,4.5,33,245,112,45
+418,London Studio #418,Studio,Standard,Entire Home,1,1,1,37.83,Budget,2020,4.5,114,214,43,17
+419,Lisbon Studio #419,Studio,Standard,Hotel Room,2,1,1,64.53,Budget,2023,4.8,17,215,158,49
+420,Bali Ski Chalet #420,Ski Chalet,Premium,Entire Home,9,4,2,174.37,Mid-Range,2023,4.7,65,328,97,69
+421,Sydney Cabin #421,Cabin,Unique,Entire Home,6,3,1,167.47,Mid-Range,2022,4.6,78,318,71,37
+422,Cape Town Loft #422,Loft,Standard,Entire Home,3,1,1,80.46,Mid-Range,2023,4.4,77,245,63,59
+423,London Boutique Hotel #423,Boutique Hotel,Premium,Entire Home,2,1,1,152.3,Mid-Range,2019,4.7,62,345,71,19
+424,Bangkok Farm Stay #424,Farm Stay,Unique,Entire Home,6,3,1,179.31,Mid-Range,2022,4.3,11,319,30,53
+425,Lisbon Ski Chalet #425,Ski Chalet,Premium,Entire Home,6,3,1,243.07,Upscale,2023,4.6,167,312,149,48
+426,Cape Town Castle #426,Castle,Luxury,Private Room,5,2,2,874.86,Luxury,2022,4.8,52,241,26,59
+427,Lisbon Houseboat #427,Houseboat,Unique,Entire Home,3,1,1,129.95,Mid-Range,2021,4.8,18,247,187,49
+428,Cape Town Glamping Tent #428,Glamping Tent,Unique,Entire Home,2,1,1,137.2,Mid-Range,2023,4.6,68,224,88,59
+429,Miami Villa #429,Villa,Luxury,Private Room,4,2,2,364.25,Upscale,2022,4.5,115,200,61,12
+430,Miami Villa #430,Villa,Luxury,Private Room,8,4,3,757.29,Luxury,2019,4.1,5,301,22,12
+431,Los Angeles Houseboat #431,Houseboat,Unique,Entire Home,5,2,2,250.16,Upscale,2021,4.6,208,362,102,8
+432,Sydney House #432,House,Standard,Private Room,6,3,1,190.55,Upscale,2022,3.7,94,357,6,37
+433,New York Castle #433,Castle,Luxury,Entire Home,8,4,3,747.91,Luxury,2018,4.7,26,283,71,4
+434,Barcelona Penthouse #434,Penthouse,Premium,Entire Home,3,1,1,390.79,Upscale,2024,4.3,107,334,30,29
+435,New York Castle #435,Castle,Luxury,Entire Home,10,5,3,432.51,Luxury,2023,4.9,117,220,107,4
+436,Lisbon Luxury Mansion #436,Luxury Mansion,Luxury,Private Room,10,5,2,1465.16,Luxury,2022,4.3,7,246,141,47
+437,New York Penthouse #437,Penthouse,Premium,Entire Home,3,1,1,281.8,Upscale,2022,4.6,5,362,117,3
+438,Dubai Ski Chalet #438,Ski Chalet,Premium,Entire Home,5,2,1,285.36,Upscale,2023,4.7,6,343,137,45
+439,Dubai Beach Resort #439,Beach Resort,Premium,Private Room,3,1,1,202.43,Upscale,2024,4.9,55,296,155,43
+440,Bali Treehouse #440,Treehouse,Unique,Private Room,3,1,1,95.8,Mid-Range,2021,4.5,41,292,99,69
+441,Bangkok House #441,House,Standard,Private Room,8,4,3,199.64,Upscale,2023,4.7,211,244,81,52
+442,Tokyo House #442,House,Standard,Private Room,4,2,2,157.5,Mid-Range,2023,4.3,20,294,79,34
+443,Bangkok Studio #443,Studio,Standard,Shared Room,2,1,1,59.72,Budget,2022,4.5,83,317,95,53
+444,London Glamping Tent #444,Glamping Tent,Unique,Entire Home,2,1,1,121.53,Mid-Range,2023,4.8,70,266,175,20
+445,Bangkok Treehouse #445,Treehouse,Unique,Private Room,2,1,1,94.52,Mid-Range,2024,4.5,100,348,117,53
+446,Bangkok House #446,House,Standard,Entire Home,10,5,3,208.3,Upscale,2021,4.2,12,315,140,54
+447,Mexico City Boutique Hotel #447,Boutique Hotel,Premium,Entire Home,3,1,1,250.69,Upscale,2019,4.6,11,232,117,62
+448,Paris Cabin #448,Cabin,Unique,Shared Room,4,2,1,152.89,Mid-Range,2022,4.3,98,328,116,22
+449,Toronto Ski Chalet #449,Ski Chalet,Premium,Entire Home,6,3,1,280.83,Upscale,2023,4.1,8,291,111,75
+450,Toronto Eco Lodge #450,Eco Lodge,Unique,Hotel Room,6,3,1,149.71,Mid-Range,2021,4.5,124,333,152,74
+451,Miami Glamping Tent #451,Glamping Tent,Unique,Private Room,4,2,1,82.02,Mid-Range,2020,4.0,266,349,109,15
+452,Mexico City Eco Lodge #452,Eco Lodge,Unique,Entire Home,6,3,1,150.36,Mid-Range,2022,4.4,80,228,43,64
+453,Mexico City Castle #453,Castle,Luxury,Entire Home,8,4,2,1021.92,Luxury,2021,4.5,114,343,52,65
+454,Mexico City Houseboat #454,Houseboat,Unique,Entire Home,6,3,1,155.58,Mid-Range,2023,4.8,121,259,20,62
+455,Mexico City Farm Stay #455,Farm Stay,Unique,Entire Home,8,4,3,103.79,Mid-Range,2023,4.6,55,306,3,63
+456,Toronto Boutique Hotel #456,Boutique Hotel,Premium,Entire Home,3,1,1,172.61,Mid-Range,2023,4.8,36,235,22,75
+457,Cape Town Castle #457,Castle,Luxury,Entire Home,12,6,4,1013.64,Luxury,2024,4.8,151,227,91,58
+458,Sydney Loft #458,Loft,Standard,Entire Home,4,2,2,91.88,Mid-Range,2024,4.7,19,228,163,39
+459,Barcelona Eco Lodge #459,Eco Lodge,Unique,Private Room,6,3,1,107.46,Mid-Range,2019,4.9,84,217,69,27
+460,Mexico City Ski Chalet #460,Ski Chalet,Premium,Entire Home,9,4,3,389.3,Upscale,2021,4.2,99,324,154,63
+461,Dubai Apartment #461,Apartment,Standard,Entire Home,2,1,1,134.85,Mid-Range,2023,4.3,5,222,84,42
+462,Mexico City Castle #462,Castle,Luxury,Hotel Room,12,6,4,888.03,Luxury,2018,5.0,5,299,182,62
+463,Miami Studio #463,Studio,Standard,Entire Home,2,1,1,30.34,Budget,2020,4.5,41,206,136,13
+464,Mexico City Treehouse #464,Treehouse,Unique,Private Room,2,1,1,152.23,Mid-Range,2024,4.2,264,312,130,63
+465,Sydney House #465,House,Standard,Entire Home,7,3,1,225.12,Upscale,2023,4.8,118,230,116,37
+466,Barcelona Eco Lodge #466,Eco Lodge,Unique,Entire Home,5,2,2,186.28,Upscale,2024,4.7,5,216,10,27
+467,London Luxury Mansion #467,Luxury Mansion,Luxury,Private Room,8,4,3,1445.94,Luxury,2023,4.4,37,215,122,19
+468,Barcelona Farm Stay #468,Farm Stay,Unique,Private Room,5,2,2,165.3,Mid-Range,2024,4.4,150,267,130,30
+469,New York Ski Chalet #469,Ski Chalet,Premium,Entire Home,9,4,2,157.12,Mid-Range,2021,4.0,48,216,35,3
+470,Tokyo House #470,House,Standard,Entire Home,10,5,2,245.31,Upscale,2019,4.6,22,331,72,34
+471,Bangkok Cabin #471,Cabin,Unique,Entire Home,4,2,2,176.65,Mid-Range,2023,4.5,253,233,134,54
+472,Lisbon Ski Chalet #472,Ski Chalet,Premium,Private Room,10,5,3,255.51,Upscale,2022,4.8,36,288,132,48
+473,Lisbon Farm Stay #473,Farm Stay,Unique,Private Room,8,4,3,139.16,Mid-Range,2023,4.6,121,316,50,47
+474,Dubai House #474,House,Standard,Entire Home,7,3,2,200.2,Upscale,2021,4.2,39,221,154,43
+475,Toronto Houseboat #475,Houseboat,Unique,Private Room,4,2,1,132.87,Mid-Range,2023,4.6,27,335,23,72
+476,Miami Tiny House #476,Tiny House,Unique,Entire Home,1,1,1,76.21,Budget,2018,4.6,12,264,15,14
+477,Cape Town Treehouse #477,Treehouse,Unique,Entire Home,2,1,1,160.17,Mid-Range,2024,4.9,253,270,183,59
+478,Cape Town Cabin #478,Cabin,Unique,Entire Home,4,2,1,187.12,Upscale,2022,4.7,6,356,127,60
+479,Mexico City Castle #479,Castle,Luxury,Shared Room,7,3,2,522.94,Luxury,2020,4.1,45,326,119,62
+480,Bali Luxury Mansion #480,Luxury Mansion,Luxury,Private Room,13,6,4,921.67,Luxury,2023,4.7,5,226,116,70
+481,Tokyo Eco Lodge #481,Eco Lodge,Unique,Private Room,5,2,2,162.89,Mid-Range,2024,4.3,17,346,168,32
+482,Mexico City Houseboat #482,Houseboat,Unique,Entire Home,4,2,2,106.71,Mid-Range,2021,4.5,45,212,179,65
+483,Paris Ski Chalet #483,Ski Chalet,Premium,Hotel Room,10,5,2,264.55,Upscale,2021,4.4,16,278,142,22
+484,Tokyo House #484,House,Standard,Entire Home,9,4,2,237.13,Upscale,2020,4.3,113,279,74,33
+485,Mexico City Houseboat #485,Houseboat,Unique,Entire Home,4,2,1,226.04,Upscale,2024,3.9,81,226,197,62
+486,Barcelona Penthouse #486,Penthouse,Premium,Hotel Room,3,1,1,384.03,Upscale,2020,4.3,55,205,9,27
+487,Dubai Eco Lodge #487,Eco Lodge,Unique,Entire Home,4,2,2,198.93,Upscale,2022,4.7,150,219,116,45
+488,Cape Town Cabin #488,Cabin,Unique,Private Room,2,1,1,118.6,Mid-Range,2022,4.6,52,312,88,57
+489,Miami Eco Lodge #489,Eco Lodge,Unique,Entire Home,2,1,1,166.84,Mid-Range,2023,4.4,201,234,141,14
+490,Dubai Villa #490,Villa,Luxury,Entire Home,4,2,1,407.6,Luxury,2022,4.9,200,335,175,44
+491,London Luxury Mansion #491,Luxury Mansion,Luxury,Private Room,12,6,3,1230.38,Luxury,2019,4.8,23,290,185,20
+492,Sydney Tiny House #492,Tiny House,Unique,Shared Room,1,1,1,99.51,Mid-Range,2023,4.2,17,224,185,40
+493,New York Tiny House #493,Tiny House,Unique,Hotel Room,3,1,1,50.12,Budget,2022,4.1,5,346,108,2
+494,Toronto Tiny House #494,Tiny House,Unique,Private Room,1,1,1,112.4,Mid-Range,2024,4.6,240,327,115,72
+495,Toronto Farm Stay #495,Farm Stay,Unique,Hotel Room,4,2,1,136.39,Mid-Range,2021,3.7,113,322,85,74
+496,Bangkok House #496,House,Standard,Entire Home,8,4,3,227.17,Upscale,2021,3.7,178,325,117,53
+497,Sydney Studio #497,Studio,Standard,Entire Home,2,1,1,49.65,Budget,2024,4.8,18,298,102,39
+498,Bali Farm Stay #498,Farm Stay,Unique,Entire Home,6,3,1,108.69,Mid-Range,2022,4.8,18,346,120,67
+499,Toronto Studio #499,Studio,Standard,Entire Home,1,1,1,31.81,Budget,2020,4.1,32,269,95,73
+500,Tokyo Luxury Mansion #500,Luxury Mansion,Luxury,Entire Home,8,4,2,1190.28,Luxury,2024,4.4,166,325,12,34

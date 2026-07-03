@@ -1,0 +1,30 @@
+AmenityKey,AmenityName,AmenityCategory
+1,Wifi,Essentials
+2,Air Conditioning,Essentials
+3,Heating,Essentials
+4,Kitchen,Essentials
+5,Washer,Essentials
+6,Dryer,Essentials
+7,TV,Comfort
+8,Coffee Maker,Comfort
+9,Dishwasher,Comfort
+10,Iron,Comfort
+11,Hair Dryer,Comfort
+12,Pool,Outdoor
+13,Hot Tub,Outdoor
+14,BBQ Grill,Outdoor
+15,Garden,Outdoor
+16,Balcony/Patio,Outdoor
+17,Smoke Detector,Safety
+18,First Aid Kit,Safety
+19,Fire Extinguisher,Safety
+20,Gym,Premium
+21,Workspace/Office,Premium
+22,EV Charger,Premium
+23,Concierge,Premium
+24,Private Entrance,Premium
+25,Baby Crib,Family
+26,High Chair,Family
+27,Pet-Friendly,Pet
+28,Free Parking,Parking
+29,Paid Parking,Parking

@@ -1,0 +1,201 @@
+HostKey,HostName,JoinDate,IsSuperhost,TotalListings,ResponseRate,AcceptanceRate,AvgResponseTimeHrs,HostCancellationRate,AvgReviewResponseDays,VerificationStatus
+1,Allison Hill,2018-05-08,False,1,0.63,0.82,16.9,0.092,1.1,Verified
+2,Noah Rhodes,2022-09-07,True,4,0.97,0.96,2.0,0.009,2.3,Pending
+3,Angie Henderson,2019-06-04,False,2,0.58,0.63,20.6,0.072,5.7,Verified
+4,Daniel Wagner,2020-11-20,True,3,0.99,0.9,1.2,0.001,4.8,Verified
+5,Cristian Santos,2021-06-06,False,1,0.68,0.66,7.9,0.096,4.7,Verified
+6,Connie Lawrence,2021-11-23,True,2,0.96,0.95,3.4,0.016,2.0,Verified
+7,Abigail Shaffer,2024-10-23,True,2,0.93,0.95,1.9,0.018,3.5,Verified
+8,Gina Moore,2021-10-13,False,1,0.68,0.9,5.0,0.065,5.4,Pending
+9,Gabrielle Davis,2021-02-13,False,5,0.68,0.9,13.6,0.098,6.1,Verified
+10,Ryan Munoz,2023-06-04,False,3,0.65,0.65,2.1,0.081,5.2,Not Verified
+11,Monica Herrera,2020-11-17,False,2,0.76,0.65,18.8,0.068,5.6,Verified
+12,Jamie Arnold,2019-06-27,False,14,0.83,0.67,7.3,0.07,1.0,Verified
+13,Lisa Hensley,2019-08-18,False,2,0.61,0.76,15.3,0.098,6.5,Verified
+14,Michele Williams,2022-06-15,False,1,0.86,0.74,7.5,0.034,0.6,Verified
+15,Dylan Miller,2022-04-03,True,2,0.99,0.98,0.7,0.005,4.8,Verified
+16,Brian Ramirez,2021-07-07,True,1,0.91,0.95,1.7,0.008,6.1,Verified
+17,Holly Wood,2022-02-08,True,1,0.92,0.93,1.0,0.004,3.5,Pending
+18,Derek Zuniga,2024-01-03,True,2,0.99,0.98,1.1,0.01,1.9,Verified
+19,Lisa Jackson,2021-08-10,True,1,0.94,0.99,4.0,0.011,5.2,Verified
+20,Carla Gray,2021-12-11,False,1,0.57,0.78,13.1,0.09,1.5,Not Verified
+21,Margaret Hawkins DDS,2018-04-13,True,2,0.91,0.98,1.4,0.012,4.5,Verified
+22,Patty Perez,2019-12-11,False,2,0.63,0.72,16.8,0.051,2.6,Verified
+23,Ethan Adams,2022-02-03,False,2,0.74,0.75,4.9,0.054,0.9,Verified
+24,Tommy Walter,2022-10-26,False,1,0.78,0.6,20.0,0.051,4.8,Not Verified
+25,Matthew Foster,2023-03-09,False,1,0.65,0.66,9.5,0.078,6.0,Verified
+26,Judy Baker,2021-05-02,True,1,0.9,0.97,2.7,0.005,5.3,Verified
+27,Justin Baker,2024-12-05,True,3,0.95,0.98,2.5,0.003,1.3,Verified
+28,Stephanie Ross,2019-04-22,False,3,0.59,0.83,21.5,0.058,4.5,Verified
+29,Zachary Hicks,2018-12-11,False,3,0.82,0.72,16.7,0.081,2.1,Verified
+30,Anthony Rodriguez,2020-08-12,False,10,0.66,0.84,7.0,0.032,1.8,Verified
+31,Rebecca Henderson,2021-11-27,False,1,0.74,0.88,4.5,0.098,1.7,Not Verified
+32,James Ferrell,2020-06-14,False,1,0.76,0.75,10.5,0.07,2.2,Verified
+33,Tricia Valencia,2018-11-11,False,2,0.77,0.8,4.7,0.093,3.8,Verified
+34,Nathan Maldonado,2019-11-13,False,2,0.79,0.87,15.5,0.051,4.1,Verified
+35,Debra Davidson,2022-06-15,False,2,0.7,0.8,13.2,0.086,6.7,Verified
+36,Jeffrey Chavez,2022-06-03,False,2,0.84,0.83,16.8,0.046,1.8,Verified
+37,Sherri Baker,2023-08-14,False,1,0.86,0.77,17.8,0.057,3.1,Verified
+38,Cassandra Gaines,2019-12-17,False,2,0.71,0.77,22.2,0.038,1.4,Verified
+39,Elizabeth Fowler,2024-10-27,False,2,0.8,0.75,20.3,0.068,6.3,Verified
+40,Brittany Farmer,2023-05-25,False,1,0.82,0.75,7.3,0.061,5.1,Verified
+41,Paula Moreno,2020-12-05,True,1,0.97,0.86,1.9,0.011,3.2,Verified
+42,Fred Smith,2023-07-16,False,5,0.55,0.71,18.6,0.09,6.7,Verified
+43,Sherry Decker,2021-05-14,False,14,0.72,0.72,16.7,0.086,5.2,Pending
+44,Anthony Humphrey,2021-10-22,True,2,0.9,0.95,1.0,0.009,0.8,Verified
+45,Angelica Tucker,2023-05-25,False,3,0.88,0.73,20.4,0.063,5.4,Verified
+46,Philip Cannon,2022-01-08,False,2,0.62,0.61,5.4,0.039,4.9,Verified
+47,John Pierce,2019-10-24,False,2,0.8,0.83,5.6,0.052,4.3,Not Verified
+48,Shane Henderson,2022-02-19,False,1,0.79,0.79,4.2,0.084,6.0,Verified
+49,Joshua Blair,2021-06-03,False,2,0.73,0.7,20.7,0.088,1.2,Not Verified
+50,Eric Carney,2021-12-17,False,3,0.89,0.68,19.8,0.068,3.6,Verified
+51,Jessica Holmes,2018-08-08,False,2,0.81,0.77,16.7,0.054,3.7,Verified
+52,Danny Morgan,2020-10-23,False,1,0.86,0.77,13.4,0.043,2.1,Verified
+53,Crystal Robinson,2022-08-15,False,2,0.83,0.63,6.9,0.078,2.5,Verified
+54,Mark Perez,2023-06-12,False,1,0.8,0.68,7.5,0.038,1.8,Verified
+55,Shannon Jones,2023-05-24,True,2,0.96,0.96,2.6,0.02,5.9,Verified
+56,Michael Lewis,2021-05-02,True,4,1.0,0.93,2.9,0.003,6.1,Verified
+57,Timothy Duncan,2020-01-09,False,1,0.88,0.74,20.1,0.058,1.0,Verified
+58,Richard Aguirre,2024-02-08,False,2,0.59,0.83,15.3,0.085,2.0,Verified
+59,Brent Jordan,2022-07-10,False,1,0.75,0.62,23.1,0.037,5.5,Verified
+60,John Daniel,2019-02-06,True,5,0.9,0.92,2.6,0.006,2.0,Verified
+61,Victoria Garcia,2020-11-19,True,3,0.97,0.99,2.0,0.011,4.7,Not Verified
+62,Gerald Hensley,2022-10-10,False,1,0.7,0.74,8.7,0.058,2.3,Verified
+63,Connor West,2023-10-09,False,5,0.56,0.67,16.8,0.09,4.3,Verified
+64,Donald Wright,2023-08-17,True,2,0.97,0.99,1.1,0.012,4.6,Verified
+65,Jessica Callahan,2020-02-28,False,1,0.61,0.72,12.9,0.076,3.1,Verified
+66,Amber Kidd,2020-07-28,False,2,0.73,0.9,16.5,0.068,3.2,Verified
+67,Tracy House,2023-04-09,False,1,0.74,0.88,11.6,0.079,1.3,Not Verified
+68,Carol Tucker,2020-01-18,False,2,0.69,0.67,20.5,0.038,6.7,Verified
+69,James Brown,2020-08-16,False,4,0.64,0.77,10.4,0.095,3.8,Pending
+70,William Baker,2023-05-27,False,2,0.55,0.82,20.4,0.071,4.8,Pending
+71,Jordan Henderson,2022-09-13,False,5,0.71,0.7,6.2,0.079,4.2,Verified
+72,Whitney Peters,2024-07-13,False,3,0.9,0.84,16.3,0.041,6.8,Verified
+73,Brittney Phillips,2021-09-15,False,2,0.56,0.64,21.2,0.098,1.0,Verified
+74,Lauren Daniels,2023-11-28,False,1,0.74,0.89,15.8,0.092,3.7,Verified
+75,Amy Silva,2024-04-24,False,1,0.58,0.89,18.7,0.079,1.2,Verified
+76,Sarah Moore,2023-05-12,True,2,0.94,0.87,2.4,0.011,5.7,Verified
+77,Angela Lopez,2020-10-05,False,1,0.63,0.79,12.1,0.077,6.3,Verified
+78,Megan Young,2024-10-10,True,1,0.96,0.91,1.4,0.017,1.8,Verified
+79,Steve Sanchez,2020-05-23,False,5,0.65,0.89,16.5,0.049,4.2,Verified
+80,Lisa Barnes,2023-05-25,False,3,0.83,0.78,9.8,0.075,4.5,Verified
+81,Kelly Donovan,2024-11-02,False,3,0.66,0.73,14.8,0.081,1.1,Verified
+82,Mike Allen,2023-06-17,False,2,0.73,0.68,5.6,0.094,6.6,Not Verified
+83,Michael Evans,2021-02-05,False,1,0.81,0.67,16.9,0.077,3.1,Pending
+84,Paul Jones,2018-09-04,False,1,0.71,0.8,16.8,0.071,5.8,Not Verified
+85,Zachary Ferrell,2022-09-11,False,1,0.87,0.67,3.4,0.088,6.4,Verified
+86,Daniel Baker,2018-08-04,True,5,0.91,0.98,1.0,0.009,4.9,Verified
+87,Shirley Suarez,2024-11-04,False,1,0.84,0.78,22.7,0.05,5.0,Verified
+88,Christopher Bass,2018-11-12,False,5,0.74,0.89,9.9,0.058,1.7,Verified
+89,Lisa Archer,2022-01-02,True,1,0.98,0.89,0.9,0.011,0.9,Verified
+90,Aimee Montoya,2020-03-26,False,1,0.87,0.6,20.9,0.04,1.3,Verified
+91,Matthew Mcmillan,2020-04-19,True,2,0.93,0.88,0.7,0.015,3.9,Verified
+92,Brian Rodriguez,2019-09-08,False,4,0.88,0.61,19.2,0.091,3.9,Verified
+93,Denise Jacobs,2021-02-16,False,2,0.8,0.73,21.8,0.053,1.5,Verified
+94,Christina Walters,2022-05-15,False,1,0.73,0.73,19.4,0.038,4.8,Pending
+95,John Whitehead,2024-07-11,False,4,0.84,0.72,18.1,0.052,2.5,Verified
+96,Anna Henderson,2023-02-14,True,1,0.91,0.96,3.3,0.011,4.3,Verified
+97,Aaron Wise,2023-07-28,False,2,0.87,0.62,8.3,0.052,1.2,Verified
+98,Deborah Figueroa,2019-09-12,True,1,0.91,0.89,1.3,0.009,4.1,Verified
+99,Jessica Smith,2022-12-09,False,2,0.56,0.68,18.8,0.095,2.8,Verified
+100,Stephen Mckee,2023-01-03,True,3,0.97,0.88,2.0,0.007,2.9,Verified
+101,Sandra Aguilar,2019-10-02,False,4,0.79,0.68,16.6,0.064,3.4,Verified
+102,Cameron Parker,2022-10-16,True,4,0.95,0.9,1.3,0.02,0.9,Verified
+103,Rebecca Valencia,2019-08-24,False,2,0.7,0.64,13.7,0.046,4.1,Verified
+104,Christine Wright,2018-01-15,False,1,0.87,0.86,14.7,0.07,5.1,Verified
+105,Richard Henson,2019-10-15,False,2,0.84,0.88,3.9,0.089,2.1,Verified
+106,Marc Moore,2023-04-11,False,1,0.82,0.62,15.9,0.067,1.8,Verified
+107,Sharon Cherry,2019-04-06,True,4,0.96,0.96,2.8,0.004,5.5,Verified
+108,Sierra Johnson,2024-11-21,False,2,0.9,0.7,23.4,0.052,3.4,Verified
+109,Evelyn Galvan,2020-02-10,False,2,0.71,0.61,10.1,0.05,4.7,Not Verified
+110,Sharon Cochran,2022-12-02,False,1,0.71,0.84,16.3,0.053,3.6,Verified
+111,Richard Rodriguez,2023-12-03,False,2,0.73,0.65,7.5,0.061,3.4,Verified
+112,Shannon Walker,2021-06-22,False,1,0.76,0.84,16.2,0.035,1.1,Verified
+113,Julia Torres,2022-03-12,False,2,0.66,0.8,16.6,0.039,5.1,Verified
+114,Crystal Johnson,2022-12-22,False,4,0.87,0.63,16.8,0.066,0.6,Verified
+115,Garrett Lin,2024-03-03,True,1,0.93,0.97,2.3,0.011,5.3,Verified
+116,Diana May,2019-03-27,False,15,0.79,0.79,21.9,0.08,0.8,Verified
+117,William Herrera,2023-08-08,False,13,0.74,0.69,19.8,0.063,5.9,Verified
+118,Ashley Waller,2023-09-17,False,2,0.7,0.65,6.4,0.072,6.2,Verified
+119,Victor Baker,2019-09-28,False,1,0.59,0.63,5.5,0.061,3.8,Pending
+120,Jeffrey Chandler,2024-01-14,False,5,0.57,0.75,7.2,0.1,2.9,Verified
+121,Larry Dixon,2019-01-10,False,3,0.87,0.74,20.3,0.083,3.5,Verified
+122,Kenneth Scott,2021-12-20,False,3,0.73,0.63,8.3,0.051,0.8,Verified
+123,April Frost,2021-09-01,False,1,0.77,0.77,17.8,0.05,0.5,Verified
+124,Michelle Harmon,2018-06-03,False,2,0.88,0.76,19.3,0.066,0.6,Pending
+125,Helen Jones,2020-01-12,False,1,0.83,0.7,18.1,0.074,5.5,Verified
+126,Erin Edwards,2020-11-06,False,6,0.84,0.81,23.6,0.063,1.7,Verified
+127,Michelle Evans,2018-04-02,False,2,0.66,0.69,10.8,0.087,3.6,Verified
+128,Jason Powell,2023-11-11,False,1,0.65,0.84,11.6,0.058,3.4,Not Verified
+129,Cameron Fisher,2021-09-09,False,1,0.83,0.82,3.7,0.072,5.8,Verified
+130,Megan Orr,2020-08-20,False,2,0.8,0.65,11.8,0.061,5.2,Not Verified
+131,Elizabeth Kelley,2024-01-03,False,4,0.78,0.72,13.3,0.082,1.5,Verified
+132,Dustin Jordan,2018-11-12,True,1,0.94,0.99,0.6,0.003,3.4,Verified
+133,Mary Marshall,2021-07-11,False,2,0.78,0.67,4.5,0.081,3.7,Verified
+134,Daniel Kennedy,2022-04-20,False,3,0.65,0.87,12.8,0.039,6.0,Verified
+135,Rebecca Jackson,2024-06-22,False,4,0.67,0.62,13.9,0.092,6.0,Verified
+136,Jose Schultz,2019-04-26,False,1,0.6,0.84,2.6,0.069,2.9,Pending
+137,Robert Potter,2021-12-24,True,2,0.95,0.91,1.9,0.011,1.3,Verified
+138,Courtney Gonzalez,2020-09-21,False,2,0.76,0.83,4.8,0.065,6.1,Pending
+139,David Alvarez,2020-12-08,True,1,0.93,0.99,3.6,0.017,2.1,Verified
+140,Angel Perry,2022-02-17,False,1,0.77,0.78,14.8,0.042,4.6,Not Verified
+141,Cheyenne Horton,2018-01-21,False,5,0.82,0.68,6.6,0.07,4.5,Verified
+142,David Douglas Jr.,2021-11-13,False,2,0.65,0.62,3.3,0.061,3.6,Verified
+143,Patricia Rodriguez,2020-06-13,False,1,0.6,0.71,14.4,0.052,3.5,Verified
+144,Christopher Rubio,2024-10-14,True,5,0.92,0.98,1.1,0.007,4.3,Verified
+145,Amber Wright,2023-08-01,False,2,0.58,0.72,12.1,0.047,4.3,Verified
+146,Joyce Solis,2018-02-14,False,2,0.6,0.68,10.0,0.058,0.8,Verified
+147,Victoria Larson,2018-09-15,False,2,0.82,0.68,23.8,0.078,1.3,Not Verified
+148,Stephanie Salazar,2020-03-07,False,1,0.76,0.72,2.9,0.033,5.1,Pending
+149,Kathy Rivas,2021-06-20,False,2,0.66,0.72,15.6,0.089,4.4,Verified
+150,Stephanie Manning,2020-01-12,False,2,0.67,0.63,11.2,0.052,6.3,Pending
+151,David Wright,2022-10-19,False,1,0.63,0.62,12.6,0.067,5.2,Verified
+152,Pamela Boyd,2024-02-07,True,5,0.9,0.9,1.0,0.014,3.2,Verified
+153,Denise Jones,2022-09-07,False,2,0.75,0.9,12.5,0.056,6.7,Verified
+154,Devon Flores,2023-11-21,False,10,0.83,0.68,12.7,0.097,2.3,Verified
+155,Brenda Hall,2022-08-11,False,2,0.72,0.77,22.6,0.081,2.4,Verified
+156,Michelle Brown,2024-03-10,False,2,0.56,0.89,3.7,0.095,4.8,Verified
+157,Joshua Perry,2022-03-04,False,2,0.77,0.78,7.3,0.077,4.0,Verified
+158,Jason Stein,2021-11-25,False,1,0.6,0.89,23.5,0.041,4.7,Pending
+159,Melissa Gates,2020-05-21,False,1,0.57,0.83,16.4,0.046,5.3,Pending
+160,Jamie Smith,2023-01-27,False,1,0.69,0.75,22.6,0.097,6.5,Pending
+161,Paul Castaneda,2020-08-21,False,1,0.74,0.75,22.6,0.09,3.5,Verified
+162,Jennifer Adkins,2022-12-06,False,2,0.55,0.7,8.5,0.077,1.8,Verified
+163,Lindsey Walker,2021-02-13,False,2,0.78,0.66,5.1,0.053,2.1,Verified
+164,Jeffrey Johnson,2020-12-19,False,2,0.55,0.8,17.2,0.034,1.3,Verified
+165,Michael Powell,2022-05-12,False,2,0.77,0.67,4.9,0.041,5.4,Verified
+166,John Anderson,2023-04-25,False,1,0.64,0.83,21.2,0.036,3.4,Verified
+167,Alyssa Long,2021-09-07,True,1,0.96,0.87,1.6,0.01,1.3,Verified
+168,Alyssa Day,2021-01-15,False,2,0.6,0.72,14.4,0.069,4.9,Verified
+169,Joel Williams,2023-10-03,False,4,0.57,0.7,3.4,0.1,6.6,Verified
+170,Daniel Murphy,2019-11-24,True,1,0.96,0.91,4.0,0.008,6.2,Not Verified
+171,Jamie Walton,2020-03-18,False,2,0.69,0.64,23.5,0.088,5.4,Not Verified
+172,Darlene Miller,2023-04-15,False,1,0.67,0.68,22.6,0.081,1.2,Pending
+173,Joshua Cooke,2018-10-02,True,1,0.94,0.95,3.6,0.005,0.8,Verified
+174,Matthew Harrington,2024-04-27,True,14,0.99,0.94,2.5,0.015,5.8,Verified
+175,Nicole Herring,2020-01-18,True,12,0.99,0.98,3.7,0.013,3.3,Verified
+176,Alex Hernandez,2020-07-14,False,3,0.6,0.71,18.6,0.063,6.0,Verified
+177,Michael Elliott,2024-09-17,False,1,0.6,0.67,6.5,0.075,6.5,Pending
+178,Michael Wang,2021-10-20,True,2,0.9,0.86,3.3,0.012,4.9,Verified
+179,Lawrence Adkins,2024-04-07,False,1,0.89,0.64,24.0,0.064,2.1,Verified
+180,Robert Oconnell,2023-07-15,False,4,0.74,0.71,7.8,0.066,3.7,Verified
+181,Alexander Collins,2021-07-02,False,1,0.75,0.67,5.2,0.048,6.6,Verified
+182,Tina Sanders,2020-10-27,True,4,0.92,0.93,3.8,0.007,5.5,Verified
+183,Angela Vaughn,2023-03-05,True,1,0.97,0.92,3.7,0.011,4.7,Verified
+184,Ashley Barton,2022-01-14,False,2,0.6,0.79,3.5,0.041,1.9,Verified
+185,Lindsay Martinez,2018-09-18,False,2,0.69,0.61,17.9,0.068,2.4,Verified
+186,Dr. Hannah Patterson,2024-02-04,False,2,0.73,0.67,15.6,0.048,2.8,Verified
+187,Jonathan Peterson,2020-12-08,False,2,0.65,0.85,3.8,0.099,4.7,Verified
+188,Samantha Garcia,2018-01-23,False,1,0.61,0.75,11.5,0.085,4.2,Pending
+189,Madison Poole,2024-12-19,True,2,0.95,0.86,0.8,0.019,6.3,Verified
+190,Jessica Gross,2019-03-25,True,5,0.98,0.97,3.8,0.006,4.2,Verified
+191,Debra Morton,2023-03-26,False,5,0.9,0.82,13.0,0.098,0.8,Verified
+192,Karen Graham,2021-06-01,False,2,0.77,0.84,11.9,0.046,4.1,Verified
+193,Debra Christian,2022-04-23,True,1,0.91,0.89,1.8,0.016,1.5,Verified
+194,Angelica Keith,2020-06-25,True,2,0.93,0.87,1.2,0.009,4.1,Verified
+195,John Bishop,2022-06-28,False,3,0.68,0.69,10.5,0.036,6.4,Not Verified
+196,Allen Rosales,2019-05-10,False,1,0.64,0.64,5.7,0.049,2.4,Verified
+197,Daniel Salinas,2021-10-07,False,4,0.71,0.64,2.1,0.058,6.0,Verified
+198,Spencer Haynes,2023-10-05,False,2,0.66,0.78,17.3,0.064,1.7,Verified
+199,Adam Vaughan,2023-06-13,False,1,0.65,0.84,10.0,0.095,1.8,Not Verified
+200,Nathan Freeman,2021-12-07,False,2,0.7,0.69,17.2,0.087,5.7,Verified
